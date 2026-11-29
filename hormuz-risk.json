@@ -2,7 +2,7 @@
   "meta": {
     "model": "Hormuz Risk Model",
     "version": "2.1-security-filter",
-    "generated_at": "2026-11-29T07:31:53.482973+00:00",
+    "generated_at": "2026-11-29T16:57:57.598874+00:00",
     "repository": "energy-data",
     "automatic": true
   },
@@ -39,17 +39,17 @@
   },
   "regional_security": {
     "available": true,
-    "score": 36.7,
+    "score": 38.7,
     "risk_level": "LOW",
     "confidence": "MEDIUM",
-    "updated": "2026-11-29 01:18 UTC",
+    "updated": "2026-11-29 10:27 UTC",
     "age_days": 0,
     "freshness": "FRESH"
   },
   "historical_context": {
     "available": true,
     "generated_at": "2026-11-23T08:00:01Z",
-    "age_days": 5,
+    "age_days": 6,
     "freshness": "AGING",
     "event_count": 297,
     "role": "historical_context_only"
@@ -63,14 +63,14 @@
     "security": {
       "weight": 0.4,
       "status": "ACTIVE",
-      "score": 31.51,
+      "score": 33.16,
       "level": "GUARDED",
       "confidence": "HIGH",
-      "event_signal": 30.59,
-      "regional_context_score": 36.7,
-      "security_events_7d": 7,
+      "event_signal": 32.18,
+      "regional_context_score": 38.7,
+      "security_events_7d": 8,
       "direct_hormuz_security_events_7d": 1,
-      "maritime_attack_events_7d": 2,
+      "maritime_attack_events_7d": 3,
       "closure_threat_events_7d": 0
     },
     "flow": {
@@ -93,7 +93,7 @@
     "status": "WAITING_FOR_FLOW_AND_LOGISTICS",
     "method": "security 40% + flow 35% + logistics 25%"
   },
-  "security_event_count_7d": 7,
+  "security_event_count_7d": 8,
   "flow_signal_count_7d": 0,
   "top_security_events": [
     {
@@ -155,6 +155,37 @@
       "security_event_type": "MARITIME_ATTACK",
       "security_score": 45.54,
       "relevance_level": "HIGH",
+      "flow_positive_signal": false,
+      "flow_negative_signal": false
+    },
+    {
+      "event_id": "2026-11-26-701034269358",
+      "date": "2026-11-26",
+      "title": "Most Gulf markets retreat on Saudi energy strikes, maritime dangers - Reuters",
+      "source": "Reuters (via Google News)",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbGhLMnhJSlpva0NsUUJkNjhXaFZuUklkNHViOGxUR1daSGduN2xtejdtYnc2WEpfdDVFWS1pY0o3YTBvMWpTdDE3ekwzamhxaUpxSUVKbHVGZXlnOTE1amRuMG1xazZlMlR2RWVqb000NnYwV3VoVWxaSnY2dkFYYklJM3VhZEFKMm9ZbHhRNy01Q09ha2ZpMW9udXRpLUo1RFh6V1FUVTNIRGoxRnN5TEgwbE1udw",
+      "category": "military",
+      "location": "Saudi Arabia",
+      "confidence": 0.55,
+      "age_days": 3,
+      "direct_hormuz": false,
+      "maritime": true,
+      "physical_attack": false,
+      "generic_attack": true,
+      "maritime_security": false,
+      "closure_threat": false,
+      "energy": true,
+      "energy_infrastructure": false,
+      "regional_maritime": false,
+      "regional_actor": false,
+      "aviation": false,
+      "distance_km": 1161.9,
+      "geographic_relevance": 0.0,
+      "textual_relevance": 0.45,
+      "temporal_weight": 0.9,
+      "security_event_type": "MARITIME_ATTACK",
+      "security_score": 31.53,
+      "relevance_level": "MEDIUM",
       "flow_positive_signal": false,
       "flow_negative_signal": false
     },
