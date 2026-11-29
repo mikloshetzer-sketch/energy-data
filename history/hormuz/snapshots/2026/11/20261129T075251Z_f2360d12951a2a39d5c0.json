@@ -1,0 +1,832 @@
+{
+  "meta": {
+    "model": "Hormuz Integrated Risk",
+    "version": "3.3-portwatch-calendar-quality",
+    "generated_at": "2026-11-29T07:52:51.005250+00:00",
+    "repository": "energy-data",
+    "mode": "PROVISIONAL"
+  },
+  "methodology": {
+    "security_weight": 0.4,
+    "physical_flow_weight": 0.35,
+    "logistics_weight": 0.25,
+    "physical_flow_requirement": "Independent physical oil-flow measurements are required.",
+    "logistics_indicator_status": "EXPERIMENTAL_UNCALIBRATED_NOT_COMPOSITE_ELIGIBLE",
+    "portwatch_calendar_quality": "Current-calendar coverage and historical observation windows are separately assessed.",
+    "ais_limitations": "AIS observation loss cannot be converted directly into physical throughput loss."
+  },
+  "input_status": {
+    "security": {
+      "file": "hormuz-risk.json",
+      "available": true,
+      "status": "FRESH",
+      "generated_at": "2026-11-29T07:31:53.482973+00:00",
+      "age_hours": 0.35,
+      "max_age_hours": 6,
+      "error": null,
+      "observation_at": null,
+      "observation_age_hours": null,
+      "observation_status": "UNKNOWN"
+    },
+    "portwatch": {
+      "file": "hormuz-flow.json",
+      "available": true,
+      "status": "FRESH",
+      "generated_at": "2026-11-28T14:30:56.725172+00:00",
+      "age_hours": 17.36,
+      "max_age_hours": 48,
+      "error": null,
+      "observation_at": "2026-11-22T23:59:59.999999+00:00",
+      "observation_age_hours": 151.88,
+      "observation_status": "STALE"
+    },
+    "live_ais": {
+      "file": "hormuz-live-ais.json",
+      "available": true,
+      "status": "STALE",
+      "generated_at": "2026-11-29T03:11:48.864411+00:00",
+      "age_hours": 4.68,
+      "max_age_hours": 2,
+      "error": null,
+      "observation_at": "2026-11-29T03:01:21+00:00",
+      "observation_age_hours": 4.86,
+      "observation_status": "STALE"
+    },
+    "vessels": {
+      "file": "hormuz-vessels.json",
+      "available": true,
+      "status": "STALE",
+      "generated_at": "2026-11-29T03:22:33.036036+00:00",
+      "age_hours": 4.5,
+      "max_age_hours": 2,
+      "error": null,
+      "observation_at": null,
+      "observation_age_hours": null,
+      "observation_status": "UNKNOWN"
+    }
+  },
+  "layers": {
+    "security": {
+      "weight": 0.4,
+      "status": "AVAILABLE",
+      "score": 31.51,
+      "level": "GUARDED",
+      "confidence": "HIGH",
+      "events_7d": 7,
+      "direct_hormuz_events_7d": 1,
+      "maritime_attacks_7d": 2,
+      "closure_threats_7d": 0,
+      "source_fresh": true,
+      "usable_for_model": true
+    },
+    "physical_flow": {
+      "weight": 0.35,
+      "status": "VALIDATION_REQUIRED",
+      "score": null,
+      "validated": false,
+      "portwatch_observation": {
+        "status": "FRESH",
+        "indicator": "AIS_OBSERVED_DISRUPTION",
+        "latest_observation": "2026-11-22",
+        "observation_age_days": 6,
+        "observation_freshness": "RECENT",
+        "source_diagnostics": {
+          "request_succeeded": true,
+          "requested_at": "2026-11-28T14:30:56.725172+00:00",
+          "latest_observation_date": "2026-11-22",
+          "observation_lag_calendar_days": 6,
+          "status": "SOURCE_DELAYED",
+          "interpretation": "A successful API request does not imply recent source observations.",
+          "latest_7d_coverage_pct": 100.0,
+          "current_7d_coverage_pct": 14.29
+        },
+        "source_delayed": true,
+        "source_observation_status": "STALE",
+        "current_observation_usable": false,
+        "historical_only": true,
+        "calendar_coverage": {
+          "current_7d_pct": 14.29,
+          "current_30d_pct": 80.0,
+          "current_7d_missing_days": 6,
+          "current_30d_missing_days": 6,
+          "current_7d_missing_dates": [
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28"
+          ],
+          "current_30d_missing_dates": [
+            "2026-11-23",
+            "2026-11-24",
+            "2026-11-25",
+            "2026-11-26",
+            "2026-11-27",
+            "2026-11-28"
+          ],
+          "historical_7d_pct": 100.0,
+          "historical_30d_pct": 100.0
+        },
+        "current_calendar_windows": {
+          "7d": {
+            "days": 1,
+            "n_total": {
+              "observations": 1,
+              "average": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "n_tanker": {
+              "observations": 1,
+              "average": 0.0,
+              "median": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "n_cargo": {
+              "observations": 1,
+              "average": 1.0,
+              "median": 1.0,
+              "min": 1.0,
+              "max": 1.0
+            },
+            "capacity_total": {
+              "observations": 1,
+              "average": 0.0,
+              "median": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "capacity_tanker_valid_only": {
+              "observations": 1,
+              "average": 0.0,
+              "median": 0.0,
+              "min": 0.0,
+              "max": 0.0
+            },
+            "capacity_quality": {
+              "valid_days": 1,
+              "invalid_days": 0,
+              "valid_pct": 100.0
+            },
+            "start_date": "2026-11-22",
+            "end_date": "2026-11-28",
+            "expected_days": 7,
+            "observed_days": 1,
+            "missing_days": 6,
+            "missing_dates": [
+              "2026-11-23",
+              "2026-11-24",
+              "2026-11-25",
+              "2026-11-26",
+              "2026-11-27",
+              "2026-11-28"
+            ],
+            "coverage_pct": 14.29,
+            "window_type": "CALENDAR_DAYS",
+            "reference": "RUN_DATE"
+          },
+          "30d": {
+            "days": 24,
+            "n_total": {
+              "observations": 24,
+              "average": 3.25,
+              "median": 3.0,
+              "min": 1.0,
+              "max": 8.0
+            },
+            "n_tanker": {
+              "observations": 24,
+              "average": 0.71,
+              "median": 1.0,
+              "min": 0.0,
+              "max": 4.0
+            },
+            "n_cargo": {
+              "observations": 24,
+              "average": 2.54,
+              "median": 2.0,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "capacity_total": {
+              "observations": 24,
+              "average": 62180.29,
+              "median": 53696.0,
+              "min": 0.0,
+              "max": 168171.0
+            },
+            "capacity_tanker_valid_only": {
+              "observations": 20,
+              "average": 11954.7,
+              "median": 0.0,
+              "min": 0.0,
+              "max": 85882.0
+            },
+            "capacity_quality": {
+              "valid_days": 20,
+              "invalid_days": 4,
+              "valid_pct": 83.33
+            },
+            "start_date": "2026-10-30",
+            "end_date": "2026-11-28",
+            "expected_days": 30,
+            "observed_days": 24,
+            "missing_days": 6,
+            "missing_dates": [
+              "2026-11-23",
+              "2026-11-24",
+              "2026-11-25",
+              "2026-11-26",
+              "2026-11-27",
+              "2026-11-28"
+            ],
+            "coverage_pct": 80.0,
+            "window_type": "CALENDAR_DAYS",
+            "reference": "RUN_DATE"
+          },
+          "90d": {
+            "days": 84,
+            "n_total": {
+              "observations": 84,
+              "average": 3.5,
+              "median": 3.0,
+              "min": 0.0,
+              "max": 8.0
+            },
+            "n_tanker": {
+              "observations": 84,
+              "average": 0.85,
+              "median": 1.0,
+              "min": 0.0,
+              "max": 4.0
+            },
+            "n_cargo": {
+              "observations": 84,
+              "average": 2.65,
+              "median": 2.0,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "capacity_total": {
+              "observations": 84,
+              "average": 74824.45,
+              "median": 65031.5,
+              "min": 0.0,
+              "max": 439887.0
+            },
+            "capacity_tanker_valid_only": {
+              "observations": 67,
+              "average": 15779.9,
+              "median": 1728.0,
+              "min": 0.0,
+              "max": 119052.0
+            },
+            "capacity_quality": {
+              "valid_days": 67,
+              "invalid_days": 17,
+              "valid_pct": 79.76
+            },
+            "start_date": "2026-08-31",
+            "end_date": "2026-11-28",
+            "expected_days": 90,
+            "observed_days": 84,
+            "missing_days": 6,
+            "missing_dates": [
+              "2026-11-23",
+              "2026-11-24",
+              "2026-11-25",
+              "2026-11-26",
+              "2026-11-27",
+              "2026-11-28"
+            ],
+            "coverage_pct": 93.33,
+            "window_type": "CALENDAR_DAYS",
+            "reference": "RUN_DATE"
+          }
+        },
+        "historical_observation_windows": {
+          "7d": {
+            "days": 7,
+            "n_total": {
+              "observations": 7,
+              "average": 2.71,
+              "median": 3.0,
+              "min": 1.0,
+              "max": 4.0
+            },
+            "n_tanker": {
+              "observations": 7,
+              "average": 0.29,
+              "median": 0.0,
+              "min": 0.0,
+              "max": 1.0
+            },
+            "n_cargo": {
+              "observations": 7,
+              "average": 2.43,
+              "median": 3.0,
+              "min": 1.0,
+              "max": 4.0
+            },
+            "capacity_total": {
+              "observations": 7,
+              "average": 81586.0,
+              "median": 77749.0,
+              "min": 0.0,
+              "max": 155221.0
+            },
+            "capacity_tanker_valid_only": {
+              "observations": 7,
+              "average": 1102.57,
+              "median": 0.0,
+              "min": 0.0,
+              "max": 4245.0
+            },
+            "capacity_quality": {
+              "valid_days": 7,
+              "invalid_days": 0,
+              "valid_pct": 100.0
+            },
+            "start_date": "2026-11-16",
+            "end_date": "2026-11-22",
+            "expected_days": 7,
+            "observed_days": 7,
+            "missing_days": 0,
+            "missing_dates": [],
+            "coverage_pct": 100.0,
+            "window_type": "CALENDAR_DAYS",
+            "reference": "LATEST_OBSERVATION"
+          },
+          "30d": {
+            "days": 30,
+            "n_total": {
+              "observations": 30,
+              "average": 3.23,
+              "median": 3.0,
+              "min": 1.0,
+              "max": 8.0
+            },
+            "n_tanker": {
+              "observations": 30,
+              "average": 0.8,
+              "median": 1.0,
+              "min": 0.0,
+              "max": 4.0
+            },
+            "n_cargo": {
+              "observations": 30,
+              "average": 2.43,
+              "median": 2.0,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "capacity_total": {
+              "observations": 30,
+              "average": 56344.17,
+              "median": 35648.5,
+              "min": 0.0,
+              "max": 168171.0
+            },
+            "capacity_tanker_valid_only": {
+              "observations": 23,
+              "average": 12626.0,
+              "median": 0.0,
+              "min": 0.0,
+              "max": 85882.0
+            },
+            "capacity_quality": {
+              "valid_days": 23,
+              "invalid_days": 7,
+              "valid_pct": 76.67
+            },
+            "start_date": "2026-10-24",
+            "end_date": "2026-11-22",
+            "expected_days": 30,
+            "observed_days": 30,
+            "missing_days": 0,
+            "missing_dates": [],
+            "coverage_pct": 100.0,
+            "window_type": "CALENDAR_DAYS",
+            "reference": "LATEST_OBSERVATION"
+          },
+          "90d": {
+            "days": 90,
+            "n_total": {
+              "observations": 90,
+              "average": 3.57,
+              "median": 3.0,
+              "min": 0.0,
+              "max": 8.0
+            },
+            "n_tanker": {
+              "observations": 90,
+              "average": 0.91,
+              "median": 1.0,
+              "min": 0.0,
+              "max": 4.0
+            },
+            "n_cargo": {
+              "observations": 90,
+              "average": 2.66,
+              "median": 2.0,
+              "min": 0.0,
+              "max": 7.0
+            },
+            "capacity_total": {
+              "observations": 90,
+              "average": 74086.96,
+              "median": 65031.5,
+              "min": 0.0,
+              "max": 439887.0
+            },
+            "capacity_tanker_valid_only": {
+              "observations": 72,
+              "average": 16272.19,
+              "median": 3311.0,
+              "min": 0.0,
+              "max": 119052.0
+            },
+            "capacity_quality": {
+              "valid_days": 72,
+              "invalid_days": 18,
+              "valid_pct": 80.0
+            },
+            "start_date": "2026-08-25",
+            "end_date": "2026-11-22",
+            "expected_days": 90,
+            "observed_days": 90,
+            "missing_days": 0,
+            "missing_dates": [],
+            "coverage_pct": 100.0,
+            "window_type": "CALENDAR_DAYS",
+            "reference": "LATEST_OBSERVATION"
+          }
+        },
+        "structural_baseline_tankers_per_day": 48.18,
+        "current_7d_tankers_per_day": 0.29,
+        "current_30d_tankers_per_day": 0.8,
+        "ais_disruption_7d": 99.4,
+        "ais_disruption_30d": 98.34,
+        "ais_disruption_reference": "LATEST_OBSERVATION_HISTORICAL",
+        "physical_flow_disruption": null,
+        "physical_flow_validated": false,
+        "warning": "PortWatch AIS disruption refers to the historical observation window ending 2026-11-22, not necessarily to the current calendar week. Missing AIS days are unknown, never zero traffic. AIS tanker counts do not measure physical oil throughput."
+      }
+    },
+    "logistics": {
+      "weight": 0.25,
+      "status": "INSUFFICIENT_DATA",
+      "score": null,
+      "score_validated": false,
+      "experimental_indicator": {
+        "score": null,
+        "status": "UNAVAILABLE",
+        "components": {},
+        "reason": "Live AIS observations are missing, stale or invalid."
+      },
+      "live_ais_available": false,
+      "vessel_tracking_available": false,
+      "observed_sources": 0,
+      "expected_sources": 2,
+      "assessment": "Logistics observations are available, but no calibrated logistics stress score has been established.",
+      "live_ais": {
+        "status": "STALE",
+        "source_status": "AVAILABLE",
+        "last_poll": "2026-11-29T03:01:21+00:00",
+        "ships_total": 3324,
+        "ships_in_strait": 46,
+        "crossings_24h": {
+          "inbound": 14,
+          "outbound": 18,
+          "total": 32
+        },
+        "crossing_statistics": {
+          "7d": {
+            "requested_days": 7,
+            "observed_days": 7,
+            "start_day": "2026-11-22",
+            "end_day": "2026-11-28",
+            "inbound_avg": 13.14,
+            "outbound_avg": 13.57,
+            "total_crossings_avg": 26.71,
+            "in_strait_avg": 48.43,
+            "inbound_total": 92,
+            "outbound_total": 95,
+            "total_crossings": 187
+          },
+          "14d": {
+            "requested_days": 14,
+            "observed_days": 14,
+            "start_day": "2026-11-15",
+            "end_day": "2026-11-28",
+            "inbound_avg": 12.79,
+            "outbound_avg": 12.43,
+            "total_crossings_avg": 25.21,
+            "in_strait_avg": 39.43,
+            "inbound_total": 179,
+            "outbound_total": 174,
+            "total_crossings": 353
+          },
+          "30d": {
+            "requested_days": 30,
+            "observed_days": 30,
+            "start_day": "2026-10-30",
+            "end_day": "2026-11-28",
+            "inbound_avg": 12.63,
+            "outbound_avg": 12.77,
+            "total_crossings_avg": 25.4,
+            "in_strait_avg": 65.6,
+            "inbound_total": 379,
+            "outbound_total": 383,
+            "total_crossings": 762
+          },
+          "trend": {
+            "outbound_7d_vs_30d_pct": 6.26,
+            "total_crossings_7d_vs_30d_pct": 5.16
+          }
+        },
+        "oil_export_proxy": {
+          "7d": {
+            "requested_days": 7,
+            "expected_complete_days": 7,
+            "observed_oil_days": 6,
+            "missing_day_count": 1,
+            "missing_days": [
+              "2026-11-23"
+            ],
+            "completeness_pct": 85.71,
+            "observed_day_average_barrels": 963671.83,
+            "observed_day_average_crude_barrels": 345805.17,
+            "observed_day_average_petrochem_barrels": 617866.67,
+            "observed_total_barrels": 5782031.0,
+            "observed_crude_barrels": 2074831.0,
+            "observed_petrochem_barrels": 3707200.0,
+            "observed_crude_ships": 1,
+            "observed_petrochem_ships": 8,
+            "missing_days_treated_as_zero": false,
+            "physical_flow_measurement": false
+          },
+          "30d": {
+            "requested_days": 30,
+            "expected_complete_days": 30,
+            "observed_oil_days": 25,
+            "missing_day_count": 5,
+            "missing_days": [
+              "2026-11-01",
+              "2026-11-06",
+              "2026-11-17",
+              "2026-11-18",
+              "2026-11-23"
+            ],
+            "completeness_pct": 83.33,
+            "observed_day_average_barrels": 1236680.28,
+            "observed_day_average_crude_barrels": 808231.72,
+            "observed_day_average_petrochem_barrels": 428448.56,
+            "observed_total_barrels": 30917007.0,
+            "observed_crude_barrels": 20205793.0,
+            "observed_petrochem_barrels": 10711214.0,
+            "observed_crude_ships": 13,
+            "observed_petrochem_ships": 38,
+            "missing_days_treated_as_zero": false,
+            "physical_flow_measurement": false
+          },
+          "trend": {
+            "observed_day_average_7d_vs_30d_pct": -22.08
+          },
+          "status": "PARTIAL_OBSERVATION",
+          "warning": "AIS-derived tanker/DWT estimate. Missing days are not assumed to mean zero physical oil flow.",
+          "physical_flow_measurement": false
+        },
+        "data_quality": {
+          "score": 90,
+          "status": "HIGH",
+          "issues": [
+            "Oil-export proxy has missing days."
+          ],
+          "interpretation": "Quality describes usability of the live AIS observation layer, not accuracy of physical oil throughput."
+        },
+        "usable_for_logistics": false,
+        "warning": "Crossing statistics and oil export estimates are AIS-derived indicators."
+      },
+      "vessels": {
+        "status": "STALE",
+        "analysis": {
+          "total_vessels": 3441,
+          "identified_vessels": 3441,
+          "oil_related_vessels": 521,
+          "crude_related_vessels": 146,
+          "product_related_vessels": 368,
+          "large_oil_tankers": 127,
+          "vlcc_ulcc_count": 61,
+          "known_oil_tanker_dwt_count": 513,
+          "total_observed_oil_tanker_dwt": 37620008.0,
+          "all_vessels_by_zone": {
+            "gulf_of_oman": 861,
+            "persian_gulf": 2534,
+            "strait": 46
+          },
+          "oil_tankers_by_zone": {
+            "gulf_of_oman": 346,
+            "persian_gulf": 167,
+            "strait": 8
+          },
+          "crude_tankers_by_zone": {
+            "gulf_of_oman": 112,
+            "persian_gulf": 27,
+            "strait": 7
+          },
+          "vlcc_ulcc_by_zone": {
+            "gulf_of_oman": 48,
+            "persian_gulf": 11,
+            "strait": 2
+          },
+          "all_vessels_by_micro_zone": {
+            "hormuz_core": 38,
+            "hormuz_east": 17,
+            "hormuz_west": 76
+          },
+          "oil_tankers_by_micro_zone": {
+            "hormuz_core": 8,
+            "hormuz_east": 5,
+            "hormuz_west": 3
+          },
+          "crude_tankers_by_micro_zone": {
+            "hormuz_core": 7,
+            "hormuz_east": 2
+          },
+          "vlcc_ulcc_by_micro_zone": {
+            "hormuz_core": 2,
+            "hormuz_east": 1
+          },
+          "tanker_size_counts": {
+            "AFRAMAX": 32,
+            "HANDYMAX_MR": 113,
+            "PANAMAX_LR1": 43,
+            "SMALL": 230,
+            "SUEZMAX": 34,
+            "ULCC": 6,
+            "UNKNOWN": 8,
+            "VLCC": 55
+          },
+          "ship_category_counts": {
+            "Accommodation Ship": 4,
+            "Aggregates Carrier": 5,
+            "Anchor Handling Vessel": 26,
+            "Asphalt/Bitumen Tanker": 36,
+            "Barge": 1,
+            "Barge Carrier": 1,
+            "Bulk Carrier": 226,
+            "Bunkering Tanker": 6,
+            "Cable Layer": 1,
+            "Cargo": 70,
+            "Chemical Tanker": 16,
+            "Container Ship": 91,
+            "Crane Barge": 1,
+            "Crane Ship": 4,
+            "Crew Boat": 37,
+            "Crude Oil Tanker": 146,
+            "Cutter Suction Dredger": 2,
+            "Deck Cargo Ship": 36,
+            "Diving Support Vessel": 6,
+            "Drilling Jack Up": 8,
+            "Fire Fighting Vessel": 25,
+            "Fishing": 568,
+            "Fishing Vessel": 2,
+            "Floating Crane": 1,
+            "Floating Storage/Production": 2,
+            "General Cargo": 136,
+            "Grab Dredger": 1,
+            "HSC": 2,
+            "Heavy Lift Vessel": 8,
+            "Heavy Load Carrier": 23,
+            "Hopper Dredger": 17,
+            "Inland, Ferry": 2,
+            "LNG Tanker": 10,
+            "LPG Tanker": 42,
+            "LPG/Chemical Tanker": 19,
+            "Landing Craft": 97,
+            "Limestone Carrier": 1,
+            "Mooring Vessel": 2,
+            "Motor Hopper": 2,
+            "Multi Purpose Offshore Vessel": 353,
+            "Navigation Aid": 167,
+            "Offshore Construction Jack Up": 1,
+            "Offshore Construction Vessel": 4,
+            "Offshore Supply Ship": 51,
+            "Oil Products Tanker": 167,
+            "Oil/Chemical Tanker": 165,
+            "Ore Carrier": 2,
+            "Passenger": 17,
+            "Passenger Ship": 3,
+            "Patrol Vessel": 1,
+            "Pilot Ship": 4,
+            "Pipe Layer": 1,
+            "Pipelay Crane Vessel": 6,
+            "Pollution Control Vessel": 3,
+            "Power Station Vessel": 1,
+            "Pusher Tug": 1,
+            "Reefer": 1,
+            "Replenishment Vessel": 1,
+            "Research/Survey Vessel": 6,
+            "Ro-Ro Cargo": 5,
+            "Ro-Ro/Container Carrier": 3,
+            "Ro-Ro/Passenger Ship": 12,
+            "Service Vessel": 89,
+            "Suction Dredger": 7,
+            "Supply Vessel": 7,
+            "Support Jack Up": 1,
+            "Tanker": 7,
+            "Towing Vessel": 7,
+            "Trailing Suction Hopper Dredger": 2,
+            "Tug": 174,
+            "Tug/Supply Vessel": 17,
+            "Unknown": 141,
+            "Utility Vessel": 17,
+            "Vehicles Carrier": 8,
+            "Water Tanker": 2,
+            "Well Stimulation Vessel": 3,
+            "Work Vessel": 21,
+            "Yacht": 280
+          }
+        },
+        "tracking_summary": {
+          "current_observed_vessels": 3441,
+          "persistent_state_vessels": 19222,
+          "confirmed_present_vessels": 1348,
+          "temporarily_missing_vessels": 2337,
+          "confirmed_disappeared_vessels": 13444,
+          "raw_appeared_this_run": 2318,
+          "raw_missing_this_run": 18566,
+          "confirmed_new_this_run": 375,
+          "confirmed_disappeared_this_run": 2446,
+          "zone_changes_this_run": 0,
+          "oil_tanker_zone_changes_this_run": 0,
+          "large_tanker_zone_changes_this_run": 0,
+          "vlcc_ulcc_zone_changes_this_run": 0,
+          "micro_zone_changes_this_run": 0,
+          "oil_tanker_micro_zone_changes_this_run": 0,
+          "large_tanker_micro_zone_changes_this_run": 0,
+          "vlcc_ulcc_micro_zone_changes_this_run": 0,
+          "confirmed_transits_this_run": 0,
+          "confirmed_micro_transits_this_run": 0,
+          "possible_direct_transits_this_run": 0,
+          "possible_micro_skipped_core_transits_this_run": 0,
+          "pruned_state_records": 2785
+        },
+        "data_quality": {
+          "score": 80,
+          "status": "MODERATE",
+          "issues": [
+            "High snapshot churn detected; persistent confirmation logic is required.",
+            "Very high snapshot churn; movement interpretation requires extra caution."
+          ],
+          "snapshot_churn_pct": 94.9,
+          "source_count_change_pct": 1.27,
+          "deduplication": {
+            "raw_records": 3441,
+            "unique_records": 3441,
+            "duplicates_removed": 0,
+            "identity_conflicts": 0,
+            "unverified_identity_records": 3441,
+            "method": "Exact valid MMSI/IMO; ambiguous records retained"
+          },
+          "interpretation": "AIS tracking usability, not physical oil-flow accuracy."
+        },
+        "usable_for_logistics": false,
+        "warning": "Vessel counts, positions and persistent identities may be affected by AIS coverage and identity churn. Confirmed transits require explicit geofence sequence validation."
+      }
+    }
+  },
+  "composite": {
+    "status": "PROVISIONAL_INCOMPLETE",
+    "validated_score": null,
+    "validated_level": null,
+    "validated": false,
+    "weights": {
+      "security": 0.4,
+      "physical_flow": 0.35,
+      "logistics": 0.25
+    },
+    "validated_weight_coverage": 0.4,
+    "missing_components": [
+      "physical_flow",
+      "logistics_score"
+    ],
+    "security_score": 31.51,
+    "physical_flow_score": null,
+    "logistics_score": null,
+    "reason": "A final weighted risk score cannot be published without validated physical oil-flow disruption and calibrated logistics stress."
+  },
+  "publication_guidance": {
+    "security_score_publishable": true,
+    "ais_indicators_publishable": true,
+    "portwatch_current_indicator_publishable": false,
+    "portwatch_historical_indicator_publishable_with_date": true,
+    "experimental_logistics_indicator_publishable_with_warning": true,
+    "final_composite_publishable": false,
+    "required_label": "PROVISIONAL - NOT A VALIDATED PHYSICAL OIL-FLOW RISK SCORE"
+  }
+}
