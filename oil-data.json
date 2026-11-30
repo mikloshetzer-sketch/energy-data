@@ -1,7 +1,7 @@
 {
   "market": {
-    "brent": "90.84 USD/hordó",
-    "wti": "83.08 USD/hordó",
+    "brent": "88.40 USD/hordó",
+    "wti": "82.83 USD/hordó",
     "inventory": "692.4 millió hordó",
     "supply": "110.0 millió hordó/nap",
     "brent_30d_trend": "-27.14%",
@@ -247,7 +247,7 @@
     "europe": {
       "level": "low",
       "label": "Korlátozott hatás",
-      "score": 3.3,
+      "score": 2.9,
       "factor": 1.0,
       "icon": "🇪🇺",
       "dependency_label": "Közepes kitettség",
@@ -257,7 +257,7 @@
     "america": {
       "level": "low",
       "label": "Korlátozott hatás",
-      "score": 2.0,
+      "score": 1.7,
       "factor": 0.6,
       "icon": "🇺🇸",
       "dependency_label": "Alacsonyabb közvetlen kitettség",
@@ -265,18 +265,18 @@
       "text": "Az amerikai piac termelői háttere miatt közvetlenül kevésbé sérülékeny, bár a globális ártrendek itt is megjelennek."
     },
     "asia": {
-      "level": "moderate",
-      "label": "Mérsékelt hatás",
-      "score": 5.2,
+      "level": "low",
+      "label": "Korlátozott hatás",
+      "score": 4.5,
       "factor": 1.55,
       "icon": "🌏",
       "dependency_label": "Nagyon magas kitettség",
       "dependency_note": "Ázsia erősen függ a közel-keleti importtól, ezért a Hormuzi-szoroshoz és a tankerforgalomhoz kapcsolódó zavarok itt csapódnak le legerősebben.",
-      "text": "Ázsia továbbra is érzékeny a közel-keleti fejleményekre, de a jelenlegi mozgás még nem utal maximális régiós nyomásra."
+      "text": "Ázsiában is megjelenik a kockázat, de a jelenlegi indikátorok még nem utalnak szélsőséges piaci átgyűrűzésre."
     }
   },
   "meta": {
-    "updated": "2026-11-29 15:37 UTC",
+    "updated": "2026-11-30 19:22 UTC",
     "source": "EIA + Yahoo Finance + ME Security Monitor"
   },
   "risk": {
@@ -286,12 +286,12 @@
     "type": "geopolitical"
   },
   "energy_risk": {
-    "score": 34.0,
+    "score": 31.0,
     "level": "moderate",
     "label": "Mérsékelt",
     "components": {
       "geopolitical": 10.0,
-      "price_level": 14.0,
+      "price_level": 11.0,
       "price_momentum": 7.0,
       "market_stress": 3.0,
       "supply_pressure": 0.0
@@ -300,16 +300,16 @@
     "method": "Összetett index: geopolitika 40%, árszint 20%, ármozgás 20%, piaci stressz 10%, készlet és kínálat 10%."
   },
   "market_stress": {
-    "score": 29.0,
+    "score": 23.0,
     "level": "watch",
     "label": "Mérsékelten feszült",
     "note": "A piac érzékenyebb a szokásosnál, de a mért adatok még nem mutatnak szélsőséges reakciót.",
     "components": {
       "volatility": 7.0,
-      "price_level": 14.0,
+      "price_level": 12.0,
       "geopolitical": 0.0,
       "supply_buffer": 0.0,
-      "brent_wti_spread": 8.0
+      "brent_wti_spread": 4.0
     },
     "triggers": [],
     "methodology": "A 0–100-as mutató a Brent és WTI napi és heti abszolút ármozgását (30%), az aktuális olajárszintet (20%), a ME Security Monitor geopolitikai kategóriáját (20%), az EIA amerikai készlet- és globális kínálati adatait (15%), valamint a Brent–WTI árkülönbséget (15%) értékeli.",
@@ -330,13 +330,13 @@
       ]
     },
     "observed_values": {
-      "brent": 90.84,
-      "wti": 83.08,
+      "brent": 88.4,
+      "wti": 82.83,
       "brent_1d_change": 0.657894736842099,
       "brent_7d_change": -3.541031837764006,
       "wti_1d_change": 1.0071235568656265,
       "wti_7d_change": -10.56981296215746,
-      "brent_wti_spread": 7.76,
+      "brent_wti_spread": 5.57,
       "inventory_million_barrels": 692.4,
       "global_supply_mbd": 110.0417754,
       "geopolitical_level": "low"
