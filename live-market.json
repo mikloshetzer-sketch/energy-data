@@ -1,27 +1,27 @@
 {
   "meta": {
-    "updated": "2026-12-01 04:10 UTC",
+    "updated": "2026-12-01 23:05 UTC",
     "source_mode": "live",
-    "generated_at": "2026-12-01T04:10:35.553321Z",
+    "generated_at": "2026-12-01T23:05:09.207263Z",
     "update_interval_minutes": 30,
     "data_mode": "periodic_market_snapshot",
     "is_streaming": false,
     "fallback_used": false
   },
   "prices": {
-    "market_brent": 89.32,
-    "market_wti": 83.81,
+    "market_brent": 92.0,
+    "market_wti": 86.33,
     "spot_brent": 91.8,
     "spot_wti": 82.24,
-    "live_brent": 89.32,
-    "live_wti": 83.81,
+    "live_brent": 92.0,
+    "live_wti": 86.33,
     "live_source": "yahoo_futures",
     "market_source": "Yahoo Finance chart",
     "spot_source": "EIA via oil-data.json",
     "market_symbol_brent": "BZ=F",
     "market_symbol_wti": "CL=F",
-    "market_timestamp_brent": "2026-12-01T03:52:01Z",
-    "market_timestamp_wti": "2026-12-01T04:00:25Z",
+    "market_timestamp_brent": "2026-12-01T21:59:30Z",
+    "market_timestamp_wti": "2026-12-01T21:55:00Z",
     "brent_fallback_used": false,
     "wti_fallback_used": false,
     "currency": "USD",
@@ -38,24 +38,24 @@
     }
   },
   "risk": {
-    "global_trade_risk_index": 42.8,
-    "middle_east_conflict_impact": 55.0,
+    "global_trade_risk_index": 44.2,
+    "middle_east_conflict_impact": 57.1,
     "middle_east_conflict_label": "high",
     "daily_change": {
-      "global_trade_risk_index_change": -1.4,
-      "middle_east_conflict_impact_change": -3.0,
-      "direction_global": "down",
-      "direction_middle_east": "down"
+      "global_trade_risk_index_change": 1.4,
+      "middle_east_conflict_impact_change": 2.1,
+      "direction_global": "up",
+      "direction_middle_east": "up"
     },
     "top_risks": [
       {
         "name": "Hormuzi-szoros",
-        "estimated_impact": 0.2364,
+        "estimated_impact": 0.2488,
         "status": "severe"
       },
       {
         "name": "Bab el-Mandeb",
-        "estimated_impact": 0.0993,
+        "estimated_impact": 0.1045,
         "status": "medium"
       },
       {
@@ -65,7 +65,7 @@
       },
       {
         "name": "Szuezi térség",
-        "estimated_impact": 0.076,
+        "estimated_impact": 0.08,
         "status": "medium"
       },
       {
@@ -75,38 +75,38 @@
       }
     ],
     "me_components": {
-      "structural_score": 68.6,
-      "osint_signal_score": 32.2,
-      "osint_raw_total_risk": 80.45,
+      "structural_score": 72.2,
+      "osint_signal_score": 31.9,
+      "osint_raw_total_risk": 79.8,
       "osint_risk_level": "LOW",
       "osint_confidence": "MEDIUM",
       "osint_total_events": 73,
       "osint_top_locations": [
         {
-          "name": "Iran",
-          "risk": 16.1
+          "name": "Yemen",
+          "risk": 15.65
         },
         {
-          "name": "Yemen",
-          "risk": 14.95
+          "name": "Iran",
+          "risk": 12.4
         },
         {
           "name": "Israel",
-          "risk": 10.6
-        },
-        {
-          "name": "Iraq",
-          "risk": 8.45
+          "risk": 8.65
         },
         {
           "name": "Gaza Strip",
-          "risk": 7.85
+          "risk": 7.5
+        },
+        {
+          "name": "Lebanon",
+          "risk": 5.7
         }
       ],
-      "osint_updated": "2026-11-30 15:30 UTC",
+      "osint_updated": "2026-12-01 06:54 UTC",
       "osint_available": true,
       "osint_stale": false,
-      "osint_age_hours": 5.59,
+      "osint_age_hours": 3.67,
       "osint_used_in_blend": true,
       "conflict_signal_score": 20.0,
       "conflict_signal_raw_index": -1.0,
@@ -136,13 +136,13 @@
         "source_available": true,
         "source_stale": true,
         "source_updated": "2026-11-23T08:00:01Z",
-        "source_age_hours": 181.09,
+        "source_age_hours": 194.57,
         "source_event_count": 297,
         "used_in_model": false
       }
     },
     "risk_meta": {
-      "updated": "2026-11-30 21:05 UTC",
+      "updated": "2026-12-01 10:33 UTC",
       "method": "chokepoint structural impact model v8 + me osint signal v1 + conflict end matrix signal v2 + local security pressure v1",
       "uses_tanker_signal": true,
       "uses_me_security_signal": true,
