@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-04 16:48 UTC",
+    "updated": "2026-12-04 23:44 UTC",
     "method": "chokepoint structural impact model v8 + me osint signal v1 + conflict end matrix signal v2 + local security pressure v1",
     "uses_tanker_signal": true,
     "uses_me_security_signal": true,
@@ -15,7 +15,7 @@
     "conflict_end_matrix_input_source": "https://raw.githubusercontent.com/mikloshetzer-sketch/conflict-end-matrix/main/docs/latest_summary.json",
     "strike_history_input_source": "https://raw.githubusercontent.com/mikloshetzer-sketch/me-security-monitor/main/data/strike_history.json",
     "stale_input_flags": {
-      "all_tracked_zone_counts_zero": true,
+      "all_tracked_zone_counts_zero": false,
       "me_security_signal_stale": false,
       "conflict_end_matrix_signal_stale": true,
       "strike_history_stale": true
@@ -43,43 +43,43 @@
     },
     "conflict_end_matrix_interpretation": "more_negative_conflict_index_means_higher_risk"
   },
-  "global_trade_risk_index": 46.1,
+  "global_trade_risk_index": 41.5,
   "middle_east_conflict_impact": {
-    "label": "high",
-    "score": 61.1,
+    "label": "medium",
+    "score": 52.0,
     "components": {
-      "structural_score": 72.5,
-      "osint_signal_score": 42.1,
-      "osint_raw_total_risk": 105.15,
+      "structural_score": 68.4,
+      "osint_signal_score": 24.8,
+      "osint_raw_total_risk": 62.0,
       "osint_risk_level": "LOW",
       "osint_confidence": "MEDIUM",
-      "osint_total_events": 108,
+      "osint_total_events": 62,
       "osint_top_locations": [
         {
-          "name": "Israel",
-          "risk": 26.05
+          "name": "Iran",
+          "risk": 12.0
         },
         {
           "name": "West Bank",
-          "risk": 14.25
+          "risk": 11.8
         },
         {
-          "name": "Iran",
-          "risk": 11.2
+          "name": "Israel",
+          "risk": 8.6
+        },
+        {
+          "name": "Syria",
+          "risk": 5.8
         },
         {
           "name": "Lebanon",
-          "risk": 9.3
-        },
-        {
-          "name": "Yemen",
-          "risk": 9.15
+          "risk": 5.7
         }
       ],
-      "osint_updated": "2026-12-04 06:51 UTC",
+      "osint_updated": "2026-12-04 17:01 UTC",
       "osint_available": true,
       "osint_stale": false,
-      "osint_age_hours": 9.95,
+      "osint_age_hours": 6.72,
       "osint_used_in_blend": true,
       "conflict_signal_score": 18.8,
       "conflict_signal_raw_index": -0.94,
@@ -109,48 +109,48 @@
         "source_available": true,
         "source_stale": true,
         "source_updated": "2026-11-23T08:00:01Z",
-        "source_age_hours": 272.8,
+        "source_age_hours": 279.73,
         "source_event_count": 297,
         "used_in_model": false
       }
     }
   },
   "daily_change": {
-    "global_trade_risk_index_change": 0.4,
-    "middle_east_conflict_impact_change": 0.8,
-    "direction_global": "up",
-    "direction_middle_east": "up"
+    "global_trade_risk_index_change": -4.2,
+    "middle_east_conflict_impact_change": -8.3,
+    "direction_global": "down",
+    "direction_middle_east": "down"
   },
   "tracked_zone_counts": {
     "hormuz": 0,
     "suez": 0,
     "bab_el_mandeb": 0,
-    "bosporus": 0
+    "bosporus": 3
   },
   "top_risks": [
     {
       "name": "Hormuzi-szoros",
-      "estimated_impact": 0.2495,
+      "estimated_impact": 0.2359,
       "status": "severe"
     },
     {
-      "name": "Bab el-Mandeb",
-      "estimated_impact": 0.1051,
+      "name": "Malaka-szoros",
+      "estimated_impact": 0.0992,
       "status": "medium"
     },
     {
-      "name": "Malaka-szoros",
-      "estimated_impact": 0.0995,
+      "name": "Bab el-Mandeb",
+      "estimated_impact": 0.0989,
       "status": "medium"
     },
     {
       "name": "Szuezi térség",
-      "estimated_impact": 0.0806,
+      "estimated_impact": 0.0756,
       "status": "medium"
     },
     {
       "name": "Boszporusz",
-      "estimated_impact": 0.0131,
+      "estimated_impact": 0.0138,
       "status": "low"
     }
   ],
@@ -163,43 +163,18 @@
       "energy_share": 0.272,
       "combined_weight": 0.2384,
       "substitution_penalty": 0.95,
-      "disruption_level": 0.9105,
+      "disruption_level": 0.9062,
       "regional_adjustment": 1.1,
       "ais_count_signal": 0,
-      "ais_signal_multiplier": 1.0,
-      "estimated_impact": 0.2495,
+      "ais_signal_multiplier": 0.95,
+      "estimated_impact": 0.2359,
       "status": "severe",
       "notes": "Kiemelten fontos olaj- és energiatranzit pont.",
       "local_security": {
         "score": 0.0,
         "premium": 0.0,
         "max_premium": 0.06,
-        "base_dynamic_disruption": 0.9105,
-        "weighted_event_sum": 0.0,
-        "relevant_event_count": 0,
-        "lookback_days": 30
-      }
-    },
-    {
-      "key": "bab_el_mandeb",
-      "name": "Bab el-Mandeb",
-      "region": "middle_east",
-      "trade_share": 0.1,
-      "energy_share": 0.116,
-      "combined_weight": 0.1112,
-      "substitution_penalty": 0.82,
-      "disruption_level": 0.838,
-      "regional_adjustment": 1.1,
-      "ais_count_signal": 0,
-      "ais_signal_multiplier": 1.0,
-      "estimated_impact": 0.1051,
-      "status": "medium",
-      "notes": "Vörös-tengeri és Szuez felé irányuló forgalom kulcspontja.",
-      "local_security": {
-        "score": 0.0,
-        "premium": 0.0,
-        "max_premium": 0.06,
-        "base_dynamic_disruption": 0.838,
+        "base_dynamic_disruption": 0.9062,
         "weighted_event_sum": 0.0,
         "relevant_event_count": 0,
         "lookback_days": 30
@@ -213,13 +188,38 @@
       "energy_share": 0.299,
       "combined_weight": 0.2813,
       "substitution_penalty": 0.88,
-      "disruption_level": 0.3826,
+      "disruption_level": 0.3815,
       "regional_adjustment": 1.0,
       "ais_count_signal": 0,
       "ais_signal_multiplier": 1.0,
-      "estimated_impact": 0.0995,
+      "estimated_impact": 0.0992,
       "status": "medium",
       "notes": "Ázsiai tengeri kereskedelem és energiaáramlás egyik fő útvonala."
+    },
+    {
+      "key": "bab_el_mandeb",
+      "name": "Bab el-Mandeb",
+      "region": "middle_east",
+      "trade_share": 0.1,
+      "energy_share": 0.116,
+      "combined_weight": 0.1112,
+      "substitution_penalty": 0.82,
+      "disruption_level": 0.8306,
+      "regional_adjustment": 1.1,
+      "ais_count_signal": 0,
+      "ais_signal_multiplier": 0.95,
+      "estimated_impact": 0.0989,
+      "status": "medium",
+      "notes": "Vörös-tengeri és Szuez felé irányuló forgalom kulcspontja.",
+      "local_security": {
+        "score": 0.0,
+        "premium": 0.0,
+        "max_premium": 0.06,
+        "base_dynamic_disruption": 0.8306,
+        "weighted_event_sum": 0.0,
+        "relevant_event_count": 0,
+        "lookback_days": 30
+      }
     },
     {
       "key": "suez",
@@ -229,11 +229,11 @@
       "energy_share": 0.11,
       "combined_weight": 0.113,
       "substitution_penalty": 0.78,
-      "disruption_level": 0.7227,
+      "disruption_level": 0.7134,
       "regional_adjustment": 1.1,
       "ais_count_signal": 0,
-      "ais_signal_multiplier": 1.0,
-      "estimated_impact": 0.0806,
+      "ais_signal_multiplier": 0.95,
+      "estimated_impact": 0.0756,
       "status": "medium",
       "notes": "A globális kereskedelem egyik fő tengelye, kerülhető, de jelentős költséggel."
     },
@@ -245,11 +245,11 @@
       "energy_share": 0.044,
       "combined_weight": 0.0428,
       "substitution_penalty": 0.72,
-      "disruption_level": 0.4249,
+      "disruption_level": 0.4229,
       "regional_adjustment": 1.0,
-      "ais_count_signal": 0,
-      "ais_signal_multiplier": 1.0,
-      "estimated_impact": 0.0131,
+      "ais_count_signal": 3,
+      "ais_signal_multiplier": 1.06,
+      "estimated_impact": 0.0138,
       "status": "low",
       "notes": "Erős regionális jelentőség, különösen a Fekete-tenger irányában."
     },
@@ -261,11 +261,11 @@
       "energy_share": 0.06,
       "combined_weight": 0.066,
       "substitution_penalty": 0.55,
-      "disruption_level": 0.2101,
+      "disruption_level": 0.206,
       "regional_adjustment": 1.0,
       "ais_count_signal": 0,
       "ais_signal_multiplier": 1.0,
-      "estimated_impact": 0.0076,
+      "estimated_impact": 0.0075,
       "status": "low",
       "notes": "Atlanti–mediterrán átjáró, magas általános tengeri jelentőséggel."
     },
