@@ -1,35 +1,35 @@
 {
   "meta": {
-    "updated": "2026-12-06 17:49 UTC",
+    "updated": "2026-12-07 00:07 UTC",
     "source_mode": "live",
-    "generated_at": "2026-12-06T17:49:19.251635Z",
+    "generated_at": "2026-12-07T00:07:57.164122Z",
     "update_interval_minutes": 30,
     "data_mode": "periodic_market_snapshot",
     "is_streaming": false,
-    "fallback_used": true
+    "fallback_used": false
   },
   "prices": {
-    "market_brent": 90.86,
-    "market_wti": 83.15,
+    "market_brent": 91.5,
+    "market_wti": 83.03,
     "spot_brent": 98.28,
     "spot_wti": 86.72,
-    "live_brent": 90.86,
-    "live_wti": 83.15,
-    "live_source": "mixed_or_spot_fallback",
-    "market_source": "OilPriceAPI",
+    "live_brent": 91.5,
+    "live_wti": 83.03,
+    "live_source": "yahoo_futures",
+    "market_source": "Yahoo Finance chart",
     "spot_source": "EIA via oil-data.json",
     "market_symbol_brent": "BZ=F",
     "market_symbol_wti": "CL=F",
-    "market_timestamp_brent": "2026-12-04T21:59:30Z",
-    "market_timestamp_wti": "2026-12-04T21:59:58Z",
-    "brent_fallback_used": true,
+    "market_timestamp_brent": "2026-12-06T23:54:25Z",
+    "market_timestamp_wti": "2026-12-06T23:57:38Z",
+    "brent_fallback_used": false,
     "wti_fallback_used": false,
     "currency": "USD",
     "unit": "USD/barrel"
   },
   "source_status": {
     "brent": {
-      "status": "independent_market_fallback",
+      "status": "market_futures",
       "error": null
     },
     "wti": {
@@ -38,12 +38,12 @@
     }
   },
   "risk": {
-    "global_trade_risk_index": 42.4,
-    "middle_east_conflict_impact": 54.2,
+    "global_trade_risk_index": 42.5,
+    "middle_east_conflict_impact": 54.4,
     "middle_east_conflict_label": "medium",
     "daily_change": {
-      "global_trade_risk_index_change": -2.7,
-      "middle_east_conflict_impact_change": -4.8,
+      "global_trade_risk_index_change": -2.6,
+      "middle_east_conflict_impact_change": -4.6,
       "direction_global": "down",
       "direction_middle_east": "down"
     },
@@ -76,19 +76,19 @@
     ],
     "me_components": {
       "structural_score": 68.6,
-      "osint_signal_score": 30.3,
-      "osint_raw_total_risk": 75.85,
+      "osint_signal_score": 30.8,
+      "osint_raw_total_risk": 77.05,
       "osint_risk_level": "LOW",
       "osint_confidence": "MEDIUM",
-      "osint_total_events": 94,
+      "osint_total_events": 90,
       "osint_top_locations": [
         {
           "name": "Israel",
-          "risk": 14.45
+          "risk": 13.8
         },
         {
           "name": "Iran",
-          "risk": 12.8
+          "risk": 12.75
         },
         {
           "name": "Syria",
@@ -99,21 +99,21 @@
           "risk": 8.4
         },
         {
-          "name": "Riyadh",
-          "risk": 6.85
+          "name": "Lebanon",
+          "risk": 7.1
         }
       ],
-      "osint_updated": "2026-12-06 03:16 UTC",
+      "osint_updated": "2026-12-06 13:32 UTC",
       "osint_available": true,
       "osint_stale": false,
-      "osint_age_hours": 9.88,
+      "osint_age_hours": 8.19,
       "osint_used_in_blend": true,
-      "conflict_signal_score": 12.0,
-      "conflict_signal_raw_index": -0.6,
+      "conflict_signal_score": 11.6,
+      "conflict_signal_raw_index": -0.58,
       "conflict_signal_assessment": "mild escalation",
       "conflict_signal_trajectory": "stabilizing",
       "conflict_signal_outlook": "Tension remains present, but escalation pressure may be easing.",
-      "conflict_signal_article_count": 25,
+      "conflict_signal_article_count": 50,
       "conflict_signal_updated": null,
       "conflict_signal_available": true,
       "conflict_signal_stale": true,
@@ -136,13 +136,13 @@
         "source_available": true,
         "source_stale": true,
         "source_updated": "2026-11-23T08:00:01Z",
-        "source_age_hours": 317.14,
+        "source_age_hours": 325.72,
         "source_event_count": 297,
         "used_in_model": false
       }
     },
     "risk_meta": {
-      "updated": "2026-12-06 13:08 UTC",
+      "updated": "2026-12-06 21:43 UTC",
       "method": "chokepoint structural impact model v8 + me osint signal v1 + conflict end matrix signal v2 + local security pressure v1",
       "uses_tanker_signal": true,
       "uses_me_security_signal": true,
