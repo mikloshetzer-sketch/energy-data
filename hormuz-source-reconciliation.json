@@ -2,7 +2,7 @@
   "meta": {
     "name": "Hormuz Source Reconciliation",
     "version": "1.0-source-definitions",
-    "generated_at": "2026-12-15T03:59:13.608739+00:00",
+    "generated_at": "2026-12-16T03:06:23.297013+00:00",
     "mode": "METHODOLOGY_AUDIT_ONLY"
   },
   "input_status": {
@@ -10,25 +10,25 @@
       "file": "hormuz-flow-validation.json",
       "available": true,
       "error": null,
-      "generated_at": "2026-12-15T03:42:26.286917+00:00"
+      "generated_at": "2026-12-16T02:58:16.123416+00:00"
     },
     "portwatch": {
       "file": "hormuz-flow.json",
       "available": true,
       "error": null,
-      "generated_at": "2026-12-13T20:22:22.264697+00:00"
+      "generated_at": "2026-12-16T01:33:32.937484+00:00"
     },
     "live_ais": {
       "file": "hormuz-live-ais.json",
       "available": true,
       "error": null,
-      "generated_at": "2026-12-14T23:14:28.743098+00:00"
+      "generated_at": "2026-12-15T16:56:53.672305+00:00"
     },
     "vessels": {
       "file": "hormuz-vessels.json",
       "available": true,
       "error": null,
-      "generated_at": "2026-12-14T11:44:51.096384+00:00"
+      "generated_at": "2026-12-15T09:02:40.799593+00:00"
     }
   },
   "source_definitions": {
@@ -37,14 +37,14 @@
       "dataset": "Daily_Chokepoints_Data",
       "portid": "chokepoint6",
       "metric": "AIS-observed daily chokepoint vessel and tanker counts",
-      "latest_observation": "2026-12-06",
-      "source_status": "SOURCE_DELAYED",
+      "latest_observation": "2026-12-13",
+      "source_status": "SOURCE_CURRENT",
       "geofence_equivalence_verified": false
     },
     "live_ais": {
       "provider": "Hormuz API",
       "metric": "API-defined daily inbound/outbound all-vessel crossings",
-      "last_poll": "2026-12-14T23:01:24+00:00",
+      "last_poll": "2026-12-15T16:31:21+00:00",
       "geofence_equivalence_verified": false,
       "same_vessel_population_as_portwatch_verified": false
     },
@@ -62,7 +62,7 @@
     }
   },
   "overlap": {
-    "common_days_with_both_live_directions": 22,
+    "common_days_with_both_live_directions": 29,
     "portwatch_zero_live_positive_days": [
       "2026-11-24",
       "2026-12-04"
@@ -72,9 +72,9 @@
         "date": "2026-11-15",
         "portwatch_all_vessels": 2,
         "portwatch_tankers": 0,
-        "live_ais_inbound_all_vessels": 9,
-        "live_ais_outbound_all_vessels": 10,
-        "live_ais_both_directions_all_vessels": 19,
+        "live_ais_inbound_all_vessels": 4,
+        "live_ais_outbound_all_vessels": 1,
+        "live_ais_both_directions_all_vessels": 5,
         "diagnostic_flags": [
           "PORTWATCH_ZERO_TANKERS_LIVE_ALL_VESSELS_POSITIVE_NOT_COMPARABLE"
         ],
@@ -318,6 +318,84 @@
         "live_ais_outbound_all_vessels": 10,
         "live_ais_both_directions_all_vessels": 25,
         "diagnostic_flags": [],
+        "numerically_comparable": false
+      },
+      {
+        "date": "2026-12-07",
+        "portwatch_all_vessels": 8,
+        "portwatch_tankers": 5,
+        "live_ais_inbound_all_vessels": 15,
+        "live_ais_outbound_all_vessels": 17,
+        "live_ais_both_directions_all_vessels": 32,
+        "diagnostic_flags": [],
+        "numerically_comparable": false
+      },
+      {
+        "date": "2026-12-08",
+        "portwatch_all_vessels": 1,
+        "portwatch_tankers": 0,
+        "live_ais_inbound_all_vessels": 10,
+        "live_ais_outbound_all_vessels": 14,
+        "live_ais_both_directions_all_vessels": 24,
+        "diagnostic_flags": [
+          "PORTWATCH_ZERO_TANKERS_LIVE_ALL_VESSELS_POSITIVE_NOT_COMPARABLE"
+        ],
+        "numerically_comparable": false
+      },
+      {
+        "date": "2026-12-09",
+        "portwatch_all_vessels": 12,
+        "portwatch_tankers": 6,
+        "live_ais_inbound_all_vessels": 40,
+        "live_ais_outbound_all_vessels": 24,
+        "live_ais_both_directions_all_vessels": 64,
+        "diagnostic_flags": [],
+        "numerically_comparable": false
+      },
+      {
+        "date": "2026-12-10",
+        "portwatch_all_vessels": 1,
+        "portwatch_tankers": 0,
+        "live_ais_inbound_all_vessels": 13,
+        "live_ais_outbound_all_vessels": 21,
+        "live_ais_both_directions_all_vessels": 34,
+        "diagnostic_flags": [
+          "PORTWATCH_ZERO_TANKERS_LIVE_ALL_VESSELS_POSITIVE_NOT_COMPARABLE"
+        ],
+        "numerically_comparable": false
+      },
+      {
+        "date": "2026-12-11",
+        "portwatch_all_vessels": 1,
+        "portwatch_tankers": 0,
+        "live_ais_inbound_all_vessels": 15,
+        "live_ais_outbound_all_vessels": 10,
+        "live_ais_both_directions_all_vessels": 25,
+        "diagnostic_flags": [
+          "PORTWATCH_ZERO_TANKERS_LIVE_ALL_VESSELS_POSITIVE_NOT_COMPARABLE"
+        ],
+        "numerically_comparable": false
+      },
+      {
+        "date": "2026-12-12",
+        "portwatch_all_vessels": 2,
+        "portwatch_tankers": 1,
+        "live_ais_inbound_all_vessels": 10,
+        "live_ais_outbound_all_vessels": 15,
+        "live_ais_both_directions_all_vessels": 25,
+        "diagnostic_flags": [],
+        "numerically_comparable": false
+      },
+      {
+        "date": "2026-12-13",
+        "portwatch_all_vessels": 1,
+        "portwatch_tankers": 0,
+        "live_ais_inbound_all_vessels": 15,
+        "live_ais_outbound_all_vessels": 17,
+        "live_ais_both_directions_all_vessels": 32,
+        "diagnostic_flags": [
+          "PORTWATCH_ZERO_TANKERS_LIVE_ALL_VESSELS_POSITIVE_NOT_COMPARABLE"
+        ],
         "numerically_comparable": false
       }
     ],
