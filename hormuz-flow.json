@@ -2,7 +2,7 @@
   "meta": {
     "collector": "Hormuz Flow Data Collector",
     "version": "1.4-calendar-freshness",
-    "generated_at": "2026-12-13T20:22:22.264697+00:00",
+    "generated_at": "2026-12-16T01:33:32.937484+00:00",
     "automatic": true,
     "repository": "energy-data",
     "mode": "AIS_FLOW_OBSERVATION"
@@ -31,36 +31,35 @@
     "measurement_role": "AIS-observed vessel traffic proxy"
   },
   "latest_observation": {
-    "date": "2026-12-06",
-    "timestamp": "2026-12-06T00:00:00+00:00",
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T00:00:00+00:00",
     "year": 2026,
     "month": 12,
     "year_month": "2026-12",
     "period": "POST_WAR",
-    "n_total": 2,
-    "n_tanker": 1,
+    "n_total": 1,
+    "n_tanker": 0,
     "n_cargo": 1,
-    "capacity_total": 40608.0,
-    "capacity_tanker": 39815.0,
+    "capacity_total": 76934.0,
+    "capacity_tanker": 0.0,
     "quality_flags": {
       "tanker_capacity_valid": true,
       "tanker_capacity_issue": null
     },
     "freshness": {
-      "status": "RECENT",
-      "age_days": 7
+      "status": "FRESH",
+      "age_days": 3
     }
   },
   "freshness": {
-    "status": "RECENT",
-    "age_days": 7
+    "status": "FRESH",
+    "age_days": 3
   },
   "data_quality": {
-    "score": 85,
+    "score": 95,
     "level": "GOOD",
     "issues": [
-      "4 of 30 recent days have invalid tanker-capacity values",
-      "API request succeeded but latest PortWatch observation is delayed",
+      "2 of 30 recent days have invalid tanker-capacity values",
       "Current 7-calendar-day window has insufficient observations"
     ]
   },
@@ -167,46 +166,46 @@
       "days": 7,
       "n_total": {
         "observations": 7,
-        "average": 2.71,
-        "median": 2.0,
-        "min": 0.0,
-        "max": 7.0
+        "average": 3.71,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 12.0
       },
       "n_tanker": {
         "observations": 7,
-        "average": 0.43,
+        "average": 1.71,
         "median": 0.0,
         "min": 0.0,
-        "max": 1.0
+        "max": 6.0
       },
       "n_cargo": {
         "observations": 7,
-        "average": 2.29,
+        "average": 2.0,
         "median": 1.0,
-        "min": 0.0,
+        "min": 1.0,
         "max": 6.0
       },
       "capacity_total": {
         "observations": 7,
-        "average": 84454.86,
-        "median": 40608.0,
-        "min": 0.0,
-        "max": 339030.0
+        "average": 59820.86,
+        "median": 69799.0,
+        "min": 10911.0,
+        "max": 122099.0
       },
       "capacity_tanker_valid_only": {
-        "observations": 6,
-        "average": 54498.5,
+        "observations": 7,
+        "average": 9277.86,
         "median": 0.0,
         "min": 0.0,
-        "max": 287176.0
+        "max": 46684.0
       },
       "capacity_quality": {
-        "valid_days": 6,
-        "invalid_days": 1,
-        "valid_pct": 85.71
+        "valid_days": 7,
+        "invalid_days": 0,
+        "valid_pct": 100.0
       },
-      "start_date": "2026-11-30",
-      "end_date": "2026-12-06",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-13",
       "expected_days": 7,
       "observed_days": 7,
       "missing_days": 0,
@@ -219,46 +218,46 @@
       "days": 30,
       "n_total": {
         "observations": 30,
-        "average": 2.37,
+        "average": 2.63,
         "median": 2.0,
         "min": 0.0,
-        "max": 7.0
+        "max": 12.0
       },
       "n_tanker": {
         "observations": 30,
-        "average": 0.43,
+        "average": 0.67,
         "median": 0.0,
         "min": 0.0,
-        "max": 2.0
+        "max": 6.0
       },
       "n_cargo": {
         "observations": 30,
-        "average": 1.93,
-        "median": 1.5,
+        "average": 1.97,
+        "median": 1.0,
         "min": 0.0,
         "max": 6.0
       },
       "capacity_total": {
         "observations": 30,
-        "average": 53443.3,
-        "median": 31582.5,
+        "average": 60204.87,
+        "median": 39711.5,
         "min": 0.0,
         "max": 339030.0
       },
       "capacity_tanker_valid_only": {
-        "observations": 26,
-        "average": 21223.46,
+        "observations": 28,
+        "average": 17599.93,
         "median": 0.0,
         "min": 0.0,
         "max": 287176.0
       },
       "capacity_quality": {
-        "valid_days": 26,
-        "invalid_days": 4,
-        "valid_pct": 86.67
+        "valid_days": 28,
+        "invalid_days": 2,
+        "valid_pct": 93.33
       },
-      "start_date": "2026-11-07",
-      "end_date": "2026-12-06",
+      "start_date": "2026-11-14",
+      "end_date": "2026-12-13",
       "expected_days": 30,
       "observed_days": 30,
       "missing_days": 0,
@@ -271,46 +270,46 @@
       "days": 90,
       "n_total": {
         "observations": 90,
-        "average": 3.31,
+        "average": 3.22,
         "median": 3.0,
         "min": 0.0,
-        "max": 8.0
+        "max": 12.0
       },
       "n_tanker": {
         "observations": 90,
-        "average": 0.77,
+        "average": 0.81,
         "median": 1.0,
         "min": 0.0,
-        "max": 4.0
+        "max": 6.0
       },
       "n_cargo": {
         "observations": 90,
-        "average": 2.54,
+        "average": 2.41,
         "median": 2.0,
         "min": 0.0,
         "max": 7.0
       },
       "capacity_total": {
         "observations": 90,
-        "average": 70821.24,
+        "average": 67992.22,
         "median": 52432.0,
         "min": 0.0,
         "max": 439887.0
       },
       "capacity_tanker_valid_only": {
-        "observations": 72,
-        "average": 18165.75,
+        "observations": 75,
+        "average": 17153.39,
         "median": 0.0,
         "min": 0.0,
         "max": 287176.0
       },
       "capacity_quality": {
-        "valid_days": 72,
-        "invalid_days": 18,
-        "valid_pct": 80.0
+        "valid_days": 75,
+        "invalid_days": 15,
+        "valid_pct": 83.33
       },
-      "start_date": "2026-09-08",
-      "end_date": "2026-12-06",
+      "start_date": "2026-09-15",
+      "end_date": "2026-12-13",
       "expected_days": 90,
       "observed_days": 90,
       "missing_days": 0,
@@ -322,195 +321,183 @@
   },
   "current_calendar_windows": {
     "7d": {
-      "days": 0,
+      "days": 4,
       "n_total": {
-        "observations": 0,
-        "average": null,
-        "median": null,
-        "min": null,
-        "max": null
+        "observations": 4,
+        "average": 1.25,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 2.0
       },
       "n_tanker": {
-        "observations": 0,
-        "average": null,
-        "median": null,
-        "min": null,
-        "max": null
+        "observations": 4,
+        "average": 0.25,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0
       },
       "n_cargo": {
-        "observations": 0,
-        "average": null,
-        "median": null,
-        "min": null,
-        "max": null
+        "observations": 4,
+        "average": 1.0,
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
       },
       "capacity_total": {
-        "observations": 0,
-        "average": null,
-        "median": null,
-        "min": null,
-        "max": null
+        "observations": 4,
+        "average": 70415.25,
+        "median": 73366.5,
+        "min": 12829.0,
+        "max": 122099.0
       },
       "capacity_tanker_valid_only": {
-        "observations": 0,
-        "average": null,
-        "median": null,
-        "min": null,
-        "max": null
+        "observations": 4,
+        "average": 11671.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 46684.0
       },
       "capacity_quality": {
-        "valid_days": 0,
+        "valid_days": 4,
         "invalid_days": 0,
-        "valid_pct": null
+        "valid_pct": 100.0
       },
-      "start_date": "2026-12-07",
-      "end_date": "2026-12-13",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-16",
       "expected_days": 7,
-      "observed_days": 0,
-      "missing_days": 7,
+      "observed_days": 4,
+      "missing_days": 3,
       "missing_dates": [
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
-      "coverage_pct": 0.0,
+      "coverage_pct": 57.14,
       "window_type": "CALENDAR_DAYS",
       "reference": "RUN_DATE"
     },
     "30d": {
-      "days": 23,
+      "days": 27,
       "n_total": {
-        "observations": 23,
-        "average": 2.3,
+        "observations": 27,
+        "average": 2.7,
         "median": 2.0,
         "min": 0.0,
-        "max": 7.0
+        "max": 12.0
       },
       "n_tanker": {
-        "observations": 23,
-        "average": 0.35,
+        "observations": 27,
+        "average": 0.74,
         "median": 0.0,
         "min": 0.0,
-        "max": 2.0
+        "max": 6.0
       },
       "n_cargo": {
-        "observations": 23,
+        "observations": 27,
         "average": 1.96,
-        "median": 2.0,
+        "median": 1.0,
         "min": 0.0,
         "max": 6.0
       },
       "capacity_total": {
-        "observations": 23,
-        "average": 60321.74,
-        "median": 38815.0,
+        "observations": 27,
+        "average": 65585.22,
+        "median": 69799.0,
         "min": 0.0,
         "max": 339030.0
       },
       "capacity_tanker_valid_only": {
-        "observations": 21,
-        "average": 20373.95,
+        "observations": 25,
+        "average": 19711.92,
         "median": 0.0,
         "min": 0.0,
         "max": 287176.0
       },
       "capacity_quality": {
-        "valid_days": 21,
+        "valid_days": 25,
         "invalid_days": 2,
-        "valid_pct": 91.3
+        "valid_pct": 92.59
       },
-      "start_date": "2026-11-14",
-      "end_date": "2026-12-13",
+      "start_date": "2026-11-17",
+      "end_date": "2026-12-16",
       "expected_days": 30,
-      "observed_days": 23,
-      "missing_days": 7,
+      "observed_days": 27,
+      "missing_days": 3,
       "missing_dates": [
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
-      "coverage_pct": 76.67,
+      "coverage_pct": 90.0,
       "window_type": "CALENDAR_DAYS",
       "reference": "RUN_DATE"
     },
     "90d": {
-      "days": 83,
+      "days": 87,
       "n_total": {
-        "observations": 83,
-        "average": 3.18,
+        "observations": 87,
+        "average": 3.26,
         "median": 3.0,
         "min": 0.0,
-        "max": 8.0
+        "max": 12.0
       },
       "n_tanker": {
-        "observations": 83,
-        "average": 0.73,
+        "observations": 87,
+        "average": 0.83,
         "median": 1.0,
         "min": 0.0,
-        "max": 4.0
+        "max": 6.0
       },
       "n_cargo": {
-        "observations": 83,
-        "average": 2.45,
+        "observations": 87,
+        "average": 2.44,
         "median": 2.0,
         "min": 0.0,
         "max": 7.0
       },
       "capacity_total": {
-        "observations": 83,
-        "average": 68681.37,
-        "median": 51573.0,
+        "observations": 87,
+        "average": 68364.16,
+        "median": 50421.0,
         "min": 0.0,
         "max": 439887.0
       },
       "capacity_tanker_valid_only": {
-        "observations": 68,
-        "average": 17964.1,
+        "observations": 73,
+        "average": 17623.34,
         "median": 0.0,
         "min": 0.0,
         "max": 287176.0
       },
       "capacity_quality": {
-        "valid_days": 68,
-        "invalid_days": 15,
-        "valid_pct": 81.93
+        "valid_days": 73,
+        "invalid_days": 14,
+        "valid_pct": 83.91
       },
-      "start_date": "2026-09-15",
-      "end_date": "2026-12-13",
+      "start_date": "2026-09-18",
+      "end_date": "2026-12-16",
       "expected_days": 90,
-      "observed_days": 83,
-      "missing_days": 7,
+      "observed_days": 87,
+      "missing_days": 3,
       "missing_dates": [
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13"
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16"
       ],
-      "coverage_pct": 92.22,
+      "coverage_pct": 96.67,
       "window_type": "CALENDAR_DAYS",
       "reference": "RUN_DATE"
     }
   },
   "source_diagnostics": {
     "request_succeeded": true,
-    "requested_at": "2026-12-13T20:22:22.264697+00:00",
-    "latest_observation_date": "2026-12-06",
-    "observation_lag_calendar_days": 7,
-    "status": "SOURCE_DELAYED",
+    "requested_at": "2026-12-16T01:33:32.937484+00:00",
+    "latest_observation_date": "2026-12-13",
+    "observation_lag_calendar_days": 3,
+    "status": "SOURCE_CURRENT",
     "interpretation": "A successful API request does not imply recent source observations.",
     "latest_7d_coverage_pct": 100.0,
-    "current_7d_coverage_pct": 0.0
+    "current_7d_coverage_pct": 57.14
   },
   "ais_observed_disruption": {
     "indicator_name": "AIS_OBSERVED_DISRUPTION",
@@ -527,16 +514,16 @@
     },
     "structural_baseline_tankers_per_day": 48.18,
     "prewar_control_tankers_per_day": 43.74,
-    "current_7d_tankers_per_day": 0.43,
-    "current_30d_tankers_per_day": 0.43,
+    "current_7d_tankers_per_day": 1.71,
+    "current_30d_tankers_per_day": 0.67,
     "seven_day": {
-      "ratio": 0.0089,
-      "disruption_score": 99.11,
+      "ratio": 0.0355,
+      "disruption_score": 96.45,
       "level": "SEVERE"
     },
     "thirty_day": {
-      "ratio": 0.0089,
-      "disruption_score": 99.11,
+      "ratio": 0.0139,
+      "disruption_score": 98.61,
       "level": "SEVERE"
     },
     "baseline_control_check": {
@@ -548,89 +535,45 @@
   },
   "monthly_diagnostics": [
     {
-      "month": "2024-09",
-      "days": 3,
-      "n_total": {
-        "observations": 3,
-        "average": 90.33,
-        "median": 80.0,
-        "min": 71.0,
-        "max": 120.0
-      },
-      "n_tanker": {
-        "observations": 3,
-        "average": 51.33,
-        "median": 43.0,
-        "min": 41.0,
-        "max": 70.0
-      },
-      "n_cargo": {
-        "observations": 3,
-        "average": 39.0,
-        "median": 37.0,
-        "min": 30.0,
-        "max": 50.0
-      },
-      "capacity_total": {
-        "observations": 3,
-        "average": 3421567.0,
-        "median": 3304331.0,
-        "min": 3063369.0,
-        "max": 3897001.0
-      },
-      "capacity_tanker_valid_only": {
-        "observations": 3,
-        "average": 2292339.67,
-        "median": 2170164.0,
-        "min": 2160689.0,
-        "max": 2546166.0
-      },
-      "capacity_quality": {
-        "valid_days": 3,
-        "invalid_days": 0,
-        "valid_pct": 100.0
-      }
-    },
-    {
       "month": "2024-10",
-      "days": 31,
+      "days": 27,
       "n_total": {
-        "observations": 31,
-        "average": 90.03,
-        "median": 89.0,
+        "observations": 27,
+        "average": 88.44,
+        "median": 87.0,
         "min": 59.0,
-        "max": 131.0
+        "max": 115.0
       },
       "n_tanker": {
-        "observations": 31,
-        "average": 50.35,
+        "observations": 27,
+        "average": 49.37,
         "median": 52.0,
         "min": 33.0,
-        "max": 72.0
+        "max": 67.0
       },
       "n_cargo": {
-        "observations": 31,
-        "average": 39.68,
-        "median": 39.0,
+        "observations": 27,
+        "average": 39.07,
+        "median": 40.0,
         "min": 21.0,
-        "max": 59.0
+        "max": 55.0
       },
       "capacity_total": {
-        "observations": 31,
-        "average": 3287058.68,
+        "observations": 27,
+        "average": 3233045.26,
         "median": 3360522.0,
         "min": 1469117.0,
-        "max": 5178889.0
+        "max": 4353774.0
       },
       "capacity_tanker_valid_only": {
-        "observations": 31,
-        "average": 2286281.42,
+        "observations": 27,
+        "average": 2254364.67,
         "median": 2332484.0,
         "min": 742883.0,
         "max": 3618751.0
       },
       "capacity_quality": {
-        "valid_days": 31,
+        "valid_days": 27,
         "invalid_days": 0,
         "valid_pct": 100.0
       }
@@ -925,7 +868,7 @@
       },
       "capacity_total": {
         "observations": 31,
-        "average": 3762261.77,
+        "average": 3762261.74,
         "median": 3802000.0,
         "min": 2226951.0,
         "max": 5240454.0
@@ -1101,7 +1044,7 @@
       },
       "capacity_total": {
         "observations": 30,
-        "average": 3163027.23,
+        "average": 3163027.2,
         "median": 3136129.0,
         "min": 1766235.0,
         "max": 5198166.0
@@ -1233,7 +1176,7 @@
       },
       "capacity_total": {
         "observations": 31,
-        "average": 2244235.16,
+        "average": 2244235.13,
         "median": 2183289.0,
         "min": 1341392.0,
         "max": 3946406.0
@@ -1737,51 +1680,51 @@
     },
     {
       "month": "2026-12",
-      "days": 6,
+      "days": 13,
       "n_total": {
-        "observations": 6,
-        "average": 2.0,
-        "median": 1.5,
+        "observations": 13,
+        "average": 2.92,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 12.0
+      },
+      "n_tanker": {
+        "observations": 13,
+        "average": 1.08,
+        "median": 0.0,
         "min": 0.0,
         "max": 6.0
       },
-      "n_tanker": {
-        "observations": 6,
-        "average": 0.33,
-        "median": 0.0,
-        "min": 0.0,
-        "max": 1.0
-      },
       "n_cargo": {
-        "observations": 6,
-        "average": 1.67,
+        "observations": 13,
+        "average": 1.85,
         "median": 1.0,
         "min": 0.0,
-        "max": 5.0
+        "max": 6.0
       },
       "capacity_total": {
-        "observations": 6,
-        "average": 75145.5,
-        "median": 20304.0,
+        "observations": 13,
+        "average": 66893.77,
+        "median": 40608.0,
         "min": 0.0,
         "max": 339030.0
       },
       "capacity_tanker_valid_only": {
-        "observations": 6,
-        "average": 54498.5,
+        "observations": 13,
+        "average": 30148.92,
         "median": 0.0,
         "min": 0.0,
         "max": 287176.0
       },
       "capacity_quality": {
-        "valid_days": 6,
+        "valid_days": 13,
         "invalid_days": 0,
         "valid_pct": 100.0
       }
     }
   ],
   "diagnostics": {
-    "raw_features_received": 2897,
+    "raw_features_received": 2904,
     "normalized_observations": 800,
     "available_fields": [
       "ObjectId",
@@ -1806,11 +1749,130 @@
       "portname",
       "year"
     ],
-    "oldest_observation": "2024-09-28",
-    "newest_observation": "2026-12-06",
-    "source_status": "SOURCE_DELAYED"
+    "oldest_observation": "2024-10-05",
+    "newest_observation": "2026-12-13",
+    "source_status": "SOURCE_CURRENT"
   },
   "history": [
+    {
+      "date": "2026-12-13",
+      "timestamp": "2026-12-13T00:00:00+00:00",
+      "year": 2026,
+      "month": 12,
+      "year_month": "2026-12",
+      "period": "POST_WAR",
+      "n_total": 1,
+      "n_tanker": 0,
+      "n_cargo": 1,
+      "capacity_total": 76934.0,
+      "capacity_tanker": 0.0,
+      "quality_flags": {
+        "tanker_capacity_valid": true,
+        "tanker_capacity_issue": null
+      }
+    },
+    {
+      "date": "2026-12-12",
+      "timestamp": "2026-12-12T00:00:00+00:00",
+      "year": 2026,
+      "month": 12,
+      "year_month": "2026-12",
+      "period": "POST_WAR",
+      "n_total": 2,
+      "n_tanker": 1,
+      "n_cargo": 1,
+      "capacity_total": 122099.0,
+      "capacity_tanker": 46684.0,
+      "quality_flags": {
+        "tanker_capacity_valid": true,
+        "tanker_capacity_issue": null
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T00:00:00+00:00",
+      "year": 2026,
+      "month": 12,
+      "year_month": "2026-12",
+      "period": "POST_WAR",
+      "n_total": 1,
+      "n_tanker": 0,
+      "n_cargo": 1,
+      "capacity_total": 12829.0,
+      "capacity_tanker": 0.0,
+      "quality_flags": {
+        "tanker_capacity_valid": true,
+        "tanker_capacity_issue": null
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "timestamp": "2026-12-10T00:00:00+00:00",
+      "year": 2026,
+      "month": 12,
+      "year_month": "2026-12",
+      "period": "POST_WAR",
+      "n_total": 1,
+      "n_tanker": 0,
+      "n_cargo": 1,
+      "capacity_total": 69799.0,
+      "capacity_tanker": 0.0,
+      "quality_flags": {
+        "tanker_capacity_valid": true,
+        "tanker_capacity_issue": null
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "timestamp": "2026-12-09T00:00:00+00:00",
+      "year": 2026,
+      "month": 12,
+      "year_month": "2026-12",
+      "period": "POST_WAR",
+      "n_total": 12,
+      "n_tanker": 6,
+      "n_cargo": 6,
+      "capacity_total": 111707.0,
+      "capacity_tanker": 10927.0,
+      "quality_flags": {
+        "tanker_capacity_valid": true,
+        "tanker_capacity_issue": null
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "timestamp": "2026-12-08T00:00:00+00:00",
+      "year": 2026,
+      "month": 12,
+      "year_month": "2026-12",
+      "period": "POST_WAR",
+      "n_total": 1,
+      "n_tanker": 0,
+      "n_cargo": 1,
+      "capacity_total": 10911.0,
+      "capacity_tanker": 0.0,
+      "quality_flags": {
+        "tanker_capacity_valid": true,
+        "tanker_capacity_issue": null
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T00:00:00+00:00",
+      "year": 2026,
+      "month": 12,
+      "year_month": "2026-12",
+      "period": "POST_WAR",
+      "n_total": 8,
+      "n_tanker": 5,
+      "n_cargo": 3,
+      "capacity_total": 14467.0,
+      "capacity_tanker": 7334.0,
+      "quality_flags": {
+        "tanker_capacity_valid": true,
+        "tanker_capacity_issue": null
+      }
+    },
     {
       "date": "2026-12-06",
       "timestamp": "2026-12-06T00:00:00+00:00",
@@ -7754,7 +7816,7 @@
       "n_total": 46,
       "n_tanker": 26,
       "n_cargo": 20,
-      "capacity_total": 1375594.0,
+      "capacity_total": 1375593.0,
       "capacity_tanker": 858100.0,
       "quality_flags": {
         "tanker_capacity_valid": true,
@@ -9624,7 +9686,7 @@
       "n_total": 86,
       "n_tanker": 39,
       "n_cargo": 47,
-      "capacity_total": 3180896.0,
+      "capacity_total": 3180895.0,
       "capacity_tanker": 2091423.0,
       "quality_flags": {
         "tanker_capacity_valid": true,
@@ -11290,7 +11352,7 @@
       "n_total": 82,
       "n_tanker": 44,
       "n_cargo": 38,
-      "capacity_total": 3530128.0,
+      "capacity_total": 3530127.0,
       "capacity_tanker": 2607278.0,
       "quality_flags": {
         "tanker_capacity_valid": true,
@@ -15217,7 +15279,7 @@
       "n_total": 112,
       "n_tanker": 57,
       "n_cargo": 55,
-      "capacity_total": 3958163.0,
+      "capacity_total": 3958162.0,
       "capacity_tanker": 2622493.0,
       "quality_flags": {
         "tanker_capacity_valid": true,
@@ -15287,125 +15349,6 @@
       "n_cargo": 37,
       "capacity_total": 4315957.0,
       "capacity_tanker": 3288386.0,
-      "quality_flags": {
-        "tanker_capacity_valid": true,
-        "tanker_capacity_issue": null
-      }
-    },
-    {
-      "date": "2024-10-04",
-      "timestamp": "2024-10-04T00:00:00+00:00",
-      "year": 2024,
-      "month": 10,
-      "year_month": "2024-10",
-      "period": "PRE_WAR",
-      "n_total": 97,
-      "n_tanker": 58,
-      "n_cargo": 39,
-      "capacity_total": 3996781.0,
-      "capacity_tanker": 2949049.0,
-      "quality_flags": {
-        "tanker_capacity_valid": true,
-        "tanker_capacity_issue": null
-      }
-    },
-    {
-      "date": "2024-10-03",
-      "timestamp": "2024-10-03T00:00:00+00:00",
-      "year": 2024,
-      "month": 10,
-      "year_month": "2024-10",
-      "period": "PRE_WAR",
-      "n_total": 86,
-      "n_tanker": 48,
-      "n_cargo": 38,
-      "capacity_total": 2518474.0,
-      "capacity_tanker": 1503108.0,
-      "quality_flags": {
-        "tanker_capacity_valid": true,
-        "tanker_capacity_issue": null
-      }
-    },
-    {
-      "date": "2024-10-02",
-      "timestamp": "2024-10-02T00:00:00+00:00",
-      "year": 2024,
-      "month": 10,
-      "year_month": "2024-10",
-      "period": "PRE_WAR",
-      "n_total": 131,
-      "n_tanker": 72,
-      "n_cargo": 59,
-      "capacity_total": 5178889.0,
-      "capacity_tanker": 3608351.0,
-      "quality_flags": {
-        "tanker_capacity_valid": true,
-        "tanker_capacity_issue": null
-      }
-    },
-    {
-      "date": "2024-10-01",
-      "timestamp": "2024-10-01T00:00:00+00:00",
-      "year": 2024,
-      "month": 10,
-      "year_month": "2024-10",
-      "period": "PRE_WAR",
-      "n_total": 89,
-      "n_tanker": 50,
-      "n_cargo": 39,
-      "capacity_total": 2912452.0,
-      "capacity_tanker": 1946370.0,
-      "quality_flags": {
-        "tanker_capacity_valid": true,
-        "tanker_capacity_issue": null
-      }
-    },
-    {
-      "date": "2024-09-30",
-      "timestamp": "2024-09-30T00:00:00+00:00",
-      "year": 2024,
-      "month": 9,
-      "year_month": "2024-09",
-      "period": "PRE_WAR",
-      "n_total": 71,
-      "n_tanker": 41,
-      "n_cargo": 30,
-      "capacity_total": 3063369.0,
-      "capacity_tanker": 2170164.0,
-      "quality_flags": {
-        "tanker_capacity_valid": true,
-        "tanker_capacity_issue": null
-      }
-    },
-    {
-      "date": "2024-09-29",
-      "timestamp": "2024-09-29T00:00:00+00:00",
-      "year": 2024,
-      "month": 9,
-      "year_month": "2024-09",
-      "period": "PRE_WAR",
-      "n_total": 80,
-      "n_tanker": 43,
-      "n_cargo": 37,
-      "capacity_total": 3897001.0,
-      "capacity_tanker": 2546166.0,
-      "quality_flags": {
-        "tanker_capacity_valid": true,
-        "tanker_capacity_issue": null
-      }
-    },
-    {
-      "date": "2024-09-28",
-      "timestamp": "2024-09-28T00:00:00+00:00",
-      "year": 2024,
-      "month": 9,
-      "year_month": "2024-09",
-      "period": "PRE_WAR",
-      "n_total": 120,
-      "n_tanker": 70,
-      "n_cargo": 50,
-      "capacity_total": 3304331.0,
-      "capacity_tanker": 2160689.0,
       "quality_flags": {
         "tanker_capacity_valid": true,
         "tanker_capacity_issue": null
