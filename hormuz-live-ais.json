@@ -2,7 +2,7 @@
   "meta": {
     "collector": "Hormuz Live AIS Collector",
     "version": "1.1-live-analysis",
-    "generated_at": "2026-12-17T14:00:50.431091+00:00",
+    "generated_at": "2026-12-17T19:12:52.459854+00:00",
     "repository": "energy-data",
     "automatic": true,
     "mode": "LIVE_AIS_OBSERVATION"
@@ -36,14 +36,14 @@
   "summary": {
     "available": true,
     "period_hours": 24,
-    "last_poll": "2026-12-17T13:31:18+00:00",
-    "total_ships": 3672,
-    "persian_gulf_ships": 2874,
-    "gulf_of_oman_ships": 798,
-    "in_strait": 54,
+    "last_poll": "2026-12-17T19:01:19+00:00",
+    "total_ships": 3350,
+    "persian_gulf_ships": 2570,
+    "gulf_of_oman_ships": 780,
+    "in_strait": 56,
     "crossings": {
-      "inbound": 14,
-      "outbound": 17,
+      "inbound": 17,
+      "outbound": 14,
       "total": 31
     },
     "estimated_oil_export": {
@@ -54,21 +54,21 @@
       "physical_flow_measurement": false
     },
     "raw": {
-      "gulf_of_oman_ships": 798,
-      "in_strait": 54,
-      "inbound": 14,
-      "last_poll": "2026-12-17T13:31:18+00:00",
+      "gulf_of_oman_ships": 780,
+      "in_strait": 56,
+      "inbound": 17,
+      "last_poll": "2026-12-17T19:01:19+00:00",
       "oil_export_barrels": 322466,
       "oil_export_crude_barrels": 0,
       "oil_export_petrochem_barrels": 322466,
-      "outbound": 17,
-      "outbound_iran": 3,
-      "outbound_oman": 1,
-      "outbound_unidentified": 13,
+      "outbound": 14,
+      "outbound_iran": 4,
+      "outbound_oman": 0,
+      "outbound_unidentified": 10,
       "period_hours": 24,
-      "persian_gulf_ships": 2874,
+      "persian_gulf_ships": 2570,
       "total_crossings": 31,
-      "total_ships": 3672
+      "total_ships": 3350
     }
   },
   "endpoint_results": {
@@ -96,66 +96,73 @@
   "crossings_by_type": [
     {
       "ship_category": "Bulk Carrier",
-      "direction": "outbound",
-      "count": 5,
-      "total_dwt": 300808.0,
-      "avg_dwt": 60162.0
+      "direction": "inbound",
+      "count": 3,
+      "total_dwt": 176493.0,
+      "avg_dwt": 58831.0
     },
     {
       "ship_category": "Bulk Carrier",
-      "direction": "inbound",
-      "count": 3,
-      "total_dwt": 181373.0,
-      "avg_dwt": 60458.0
-    },
-    {
-      "ship_category": "Cargo",
       "direction": "outbound",
       "count": 3,
-      "total_dwt": null,
-      "avg_dwt": null
-    },
-    {
-      "ship_category": "General Cargo",
-      "direction": "inbound",
-      "count": 3,
-      "total_dwt": 39809.0,
-      "avg_dwt": 13270.0
-    },
-    {
-      "ship_category": "Cargo",
-      "direction": "in_strait",
-      "count": 2,
-      "total_dwt": null,
-      "avg_dwt": null
+      "total_dwt": 155510.0,
+      "avg_dwt": 51837.0
     },
     {
       "ship_category": "Deck Cargo Ship",
       "direction": "in_strait",
-      "count": 2,
-      "total_dwt": 9000.0,
-      "avg_dwt": 4500.0
-    },
-    {
-      "ship_category": "General Cargo",
-      "direction": "outbound",
-      "count": 2,
-      "total_dwt": 32496.0,
-      "avg_dwt": 16248.0
-    },
-    {
-      "ship_category": "Landing Craft",
-      "direction": "in_strait",
-      "count": 2,
-      "total_dwt": 1007.0,
-      "avg_dwt": 504.0
+      "count": 3,
+      "total_dwt": 14490.0,
+      "avg_dwt": 4830.0
     },
     {
       "ship_category": "Multi Purpose Offshore Vessel",
       "direction": "outbound",
+      "count": 3,
+      "total_dwt": 7402.0,
+      "avg_dwt": 2467.0
+    },
+    {
+      "ship_category": "Asphalt/Bitumen Tanker",
+      "direction": "in_strait",
       "count": 2,
-      "total_dwt": 3778.0,
-      "avg_dwt": 1889.0
+      "total_dwt": 15765.0,
+      "avg_dwt": 7883.0
+    },
+    {
+      "ship_category": "Cargo",
+      "direction": "in_strait",
+      "count": 2,
+      "total_dwt": null,
+      "avg_dwt": null
+    },
+    {
+      "ship_category": "Cargo",
+      "direction": "outbound",
+      "count": 2,
+      "total_dwt": null,
+      "avg_dwt": null
+    },
+    {
+      "ship_category": "Container Ship",
+      "direction": "outbound",
+      "count": 2,
+      "total_dwt": 13650.0,
+      "avg_dwt": 6825.0
+    },
+    {
+      "ship_category": "General Cargo",
+      "direction": "inbound",
+      "count": 2,
+      "total_dwt": 29136.0,
+      "avg_dwt": 14568.0
+    },
+    {
+      "ship_category": "Asphalt/Bitumen Tanker",
+      "direction": "inbound",
+      "count": 1,
+      "total_dwt": 5895.0,
+      "avg_dwt": 5895.0
     },
     {
       "ship_category": "Bulk Carrier",
@@ -180,24 +187,10 @@
     },
     {
       "ship_category": "Container Ship",
-      "direction": "in_strait",
-      "count": 1,
-      "total_dwt": 6800.0,
-      "avg_dwt": 6800.0
-    },
-    {
-      "ship_category": "Container Ship",
       "direction": "inbound",
       "count": 1,
       "total_dwt": 7000.0,
       "avg_dwt": 7000.0
-    },
-    {
-      "ship_category": "Container Ship",
-      "direction": "outbound",
-      "count": 1,
-      "total_dwt": 6850.0,
-      "avg_dwt": 6850.0
     },
     {
       "ship_category": "Deck Cargo Ship",
@@ -207,18 +200,18 @@
       "avg_dwt": 5410.0
     },
     {
-      "ship_category": "Fishing",
-      "direction": "in_strait",
-      "count": 1,
-      "total_dwt": null,
-      "avg_dwt": null
-    },
-    {
       "ship_category": "General Cargo",
       "direction": "in_strait",
       "count": 1,
       "total_dwt": 1500.0,
       "avg_dwt": 1500.0
+    },
+    {
+      "ship_category": "General Cargo",
+      "direction": "outbound",
+      "count": 1,
+      "total_dwt": 31776.0,
+      "avg_dwt": 31776.0
     },
     {
       "ship_category": "HSC",
@@ -236,10 +229,24 @@
     },
     {
       "ship_category": "Landing Craft",
-      "direction": "outbound",
+      "direction": "in_strait",
       "count": 1,
-      "total_dwt": 463.0,
-      "avg_dwt": 463.0
+      "total_dwt": 0.0,
+      "avg_dwt": 0.0
+    },
+    {
+      "ship_category": "Landing Craft",
+      "direction": "inbound",
+      "count": 1,
+      "total_dwt": 1380.0,
+      "avg_dwt": 1380.0
+    },
+    {
+      "ship_category": "Multi Purpose Offshore Vessel",
+      "direction": "inbound",
+      "count": 1,
+      "total_dwt": 1310.0,
+      "avg_dwt": 1310.0
     },
     {
       "ship_category": "Offshore Supply Ship",
@@ -268,6 +275,13 @@
       "count": 1,
       "total_dwt": 46308.0,
       "avg_dwt": 46308.0
+    },
+    {
+      "ship_category": "Passenger",
+      "direction": "inbound",
+      "count": 1,
+      "total_dwt": null,
+      "avg_dwt": null
     },
     {
       "ship_category": "Tender",
@@ -309,17 +323,17 @@
     {
       "day": "2026-11-17",
       "direction": "in_strait",
-      "count": 16
-    },
-    {
-      "day": "2026-11-17",
-      "direction": "inbound",
       "count": 3
     },
     {
       "day": "2026-11-17",
+      "direction": "inbound",
+      "count": 1
+    },
+    {
+      "day": "2026-11-17",
       "direction": "outbound",
-      "count": 5
+      "count": 2
     },
     {
       "day": "2026-11-18",
@@ -759,17 +773,17 @@
     {
       "day": "2026-12-17",
       "direction": "in_strait",
-      "count": 65
+      "count": 70
     },
     {
       "day": "2026-12-17",
       "direction": "inbound",
-      "count": 8
+      "count": 13
     },
     {
       "day": "2026-12-17",
       "direction": "outbound",
-      "count": 7
+      "count": 9
     }
   ],
   "daily_oil_export": {
@@ -1129,17 +1143,17 @@
         "observed_days": 30,
         "start_day": "2026-11-17",
         "end_day": "2026-12-16",
-        "inbound_avg": 13.1,
-        "outbound_avg": 13.33,
-        "total_crossings_avg": 26.43,
-        "in_strait_avg": 36.23,
-        "inbound_total": 393,
-        "outbound_total": 400,
-        "total_crossings": 793
+        "inbound_avg": 13.03,
+        "outbound_avg": 13.23,
+        "total_crossings_avg": 26.27,
+        "in_strait_avg": 35.8,
+        "inbound_total": 391,
+        "outbound_total": 397,
+        "total_crossings": 788
       },
       "trend": {
-        "outbound_7d_vs_30d_pct": 20.03,
-        "total_crossings_7d_vs_30d_pct": 9.72
+        "outbound_7d_vs_30d_pct": 20.94,
+        "total_crossings_7d_vs_30d_pct": 10.39
       }
     },
     "oil_export_proxy": {
