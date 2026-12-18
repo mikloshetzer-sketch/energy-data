@@ -1,9 +1,9 @@
 {
   "market": {
-    "brent": "87.02 USD/hordó",
-    "wti": "80.37 USD/hordó",
+    "brent": "87.31 USD/hordó",
+    "wti": "80.32 USD/hordó",
     "inventory": "685.6 millió hordó",
-    "supply": "102 millió hordó/nap",
+    "supply": "109.7 millió hordó/nap",
     "brent_30d_trend": "-30.09%",
     "brent_1d_change": "-1.13%",
     "brent_7d_change": "-14.00%",
@@ -15,7 +15,7 @@
     "wti": "77.73 USD/hordó"
   },
   "production": {
-    "current": "102 millió hordó/nap",
+    "current": "109.7 millió hordó/nap",
     "series": [
       {
         "date": "2026-01",
@@ -247,7 +247,7 @@
     "europe": {
       "level": "low",
       "label": "Korlátozott hatás",
-      "score": 2.7,
+      "score": 2.8,
       "factor": 1.0,
       "icon": "🇪🇺",
       "dependency_label": "Közepes kitettség",
@@ -257,7 +257,7 @@
     "america": {
       "level": "low",
       "label": "Korlátozott hatás",
-      "score": 1.6,
+      "score": 1.7,
       "factor": 0.6,
       "icon": "🇺🇸",
       "dependency_label": "Alacsonyabb közvetlen kitettség",
@@ -267,7 +267,7 @@
     "asia": {
       "level": "low",
       "label": "Korlátozott hatás",
-      "score": 4.3,
+      "score": 4.4,
       "factor": 1.55,
       "icon": "🌏",
       "dependency_label": "Nagyon magas kitettség",
@@ -276,7 +276,7 @@
     }
   },
   "meta": {
-    "updated": "2026-12-17 13:15 UTC",
+    "updated": "2026-12-18 12:53 UTC",
     "source": "EIA + Yahoo Finance + ME Security Monitor"
   },
   "risk": {
@@ -315,10 +315,8 @@
     "methodology": "A 0–100-as mutató a Brent és WTI napi és heti abszolút ármozgását (30%), az aktuális olajárszintet (20%), a ME Security Monitor geopolitikai kategóriáját (20%), az EIA amerikai készlet- és globális kínálati adatait (15%), valamint a Brent–WTI árkülönbséget (15%) értékeli.",
     "limitations": "A mutató nem mér közvetlenül tankerforgalmat, biztosítási díjakat, szoroslezárást vagy tényleges fizikai termeléskiesést.",
     "data_quality": {
-      "completeness_percent": 89,
-      "missing_fields": [
-        "global_supply"
-      ],
+      "completeness_percent": 100,
+      "missing_fields": [],
       "available_fields": [
         "brent_price",
         "wti_price",
@@ -327,19 +325,20 @@
         "wti_1d",
         "wti_7d",
         "geopolitical",
-        "inventory"
+        "inventory",
+        "global_supply"
       ]
     },
     "observed_values": {
-      "brent": 87.02,
-      "wti": 80.37,
+      "brent": 87.31,
+      "wti": 80.32,
       "brent_1d_change": -1.127195064072144,
       "brent_7d_change": -13.995252348023534,
       "wti_1d_change": -1.8436671296880842,
       "wti_7d_change": -8.71403405754551,
-      "brent_wti_spread": 6.65,
+      "brent_wti_spread": 6.99,
       "inventory_million_barrels": 685.6,
-      "global_supply_mbd": null,
+      "global_supply_mbd": 109.6963828,
       "geopolitical_level": "low"
     }
   },
