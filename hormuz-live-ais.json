@@ -2,7 +2,7 @@
   "meta": {
     "collector": "Hormuz Live AIS Collector",
     "version": "1.1-live-analysis",
-    "generated_at": "2026-12-19T15:33:26.966293+00:00",
+    "generated_at": "2026-12-19T19:36:09.302028+00:00",
     "repository": "energy-data",
     "automatic": true,
     "mode": "LIVE_AIS_OBSERVATION"
@@ -36,11 +36,11 @@
   "summary": {
     "available": true,
     "period_hours": 24,
-    "last_poll": "2026-12-19T15:31:24+00:00",
-    "total_ships": 1922,
-    "persian_gulf_ships": 1259,
-    "gulf_of_oman_ships": 663,
-    "in_strait": 8,
+    "last_poll": "2026-12-19T19:31:19+00:00",
+    "total_ships": 1934,
+    "persian_gulf_ships": 1274,
+    "gulf_of_oman_ships": 660,
+    "in_strait": 3,
     "crossings": {
       "inbound": 9,
       "outbound": 14,
@@ -54,21 +54,21 @@
       "physical_flow_measurement": false
     },
     "raw": {
-      "gulf_of_oman_ships": 663,
-      "in_strait": 8,
+      "gulf_of_oman_ships": 660,
+      "in_strait": 3,
       "inbound": 9,
-      "last_poll": "2026-12-19T15:31:24+00:00",
+      "last_poll": "2026-12-19T19:31:19+00:00",
       "oil_export_barrels": 264077,
       "oil_export_crude_barrels": 0,
       "oil_export_petrochem_barrels": 264077,
       "outbound": 14,
-      "outbound_iran": 2,
+      "outbound_iran": 3,
       "outbound_oman": 0,
-      "outbound_unidentified": 12,
+      "outbound_unidentified": 11,
       "period_hours": 24,
-      "persian_gulf_ships": 1259,
+      "persian_gulf_ships": 1274,
       "total_crossings": 23,
-      "total_ships": 1922
+      "total_ships": 1934
     }
   },
   "endpoint_results": {
@@ -102,13 +102,6 @@
       "avg_dwt": 76221.0
     },
     {
-      "ship_category": "General Cargo",
-      "direction": "inbound",
-      "count": 3,
-      "total_dwt": 62600.0,
-      "avg_dwt": 20867.0
-    },
-    {
       "ship_category": "Fishing",
       "direction": "outbound",
       "count": 2,
@@ -116,11 +109,11 @@
       "avg_dwt": null
     },
     {
-      "ship_category": "Tug",
+      "ship_category": "General Cargo",
       "direction": "inbound",
       "count": 2,
-      "total_dwt": 84.0,
-      "avg_dwt": 84.0
+      "total_dwt": 38566.0,
+      "avg_dwt": 19283.0
     },
     {
       "ship_category": "Aggregates Carrier",
@@ -144,11 +137,11 @@
       "avg_dwt": 5895.0
     },
     {
-      "ship_category": "Cargo",
-      "direction": "in_strait",
+      "ship_category": "Bulk Carrier",
+      "direction": "inbound",
       "count": 1,
-      "total_dwt": null,
-      "avg_dwt": null
+      "total_dwt": 81623.0,
+      "avg_dwt": 81623.0
     },
     {
       "ship_category": "Cargo",
@@ -165,8 +158,15 @@
       "avg_dwt": 46344.0
     },
     {
+      "ship_category": "Fishing",
+      "direction": "inbound",
+      "count": 1,
+      "total_dwt": null,
+      "avg_dwt": null
+    },
+    {
       "ship_category": "General Cargo",
-      "direction": "in_strait",
+      "direction": "outbound",
       "count": 1,
       "total_dwt": 31671.0,
       "avg_dwt": 31671.0
@@ -214,18 +214,18 @@
       "avg_dwt": 37923.0
     },
     {
-      "ship_category": "Passenger",
-      "direction": "outbound",
-      "count": 1,
-      "total_dwt": null,
-      "avg_dwt": null
-    },
-    {
       "ship_category": "Tender",
       "direction": "outbound",
       "count": 1,
       "total_dwt": 0.0,
       "avg_dwt": 0.0
+    },
+    {
+      "ship_category": "Tug",
+      "direction": "inbound",
+      "count": 1,
+      "total_dwt": 84.0,
+      "avg_dwt": 84.0
     },
     {
       "ship_category": "Tug",
@@ -246,16 +246,11 @@
     {
       "day": "2026-11-19",
       "direction": "in_strait",
-      "count": 12
+      "count": 11
     },
     {
       "day": "2026-11-19",
       "direction": "inbound",
-      "count": 3
-    },
-    {
-      "day": "2026-11-19",
-      "direction": "outbound",
       "count": 3
     },
     {
@@ -686,7 +681,7 @@
     {
       "day": "2026-12-18",
       "direction": "inbound",
-      "count": 7
+      "count": 9
     },
     {
       "day": "2026-12-18",
@@ -706,23 +701,11 @@
     {
       "day": "2026-12-19",
       "direction": "outbound",
-      "count": 8
+      "count": 9
     }
   ],
   "daily_oil_export": {
     "days": [
-      {
-        "day": "2026-11-19",
-        "crude": {
-          "ships": 0,
-          "barrels": 0
-        },
-        "petrochem": {
-          "ships": 1,
-          "barrels": 42993
-        },
-        "total_barrels": 42993
-      },
       {
         "day": "2026-11-20",
         "crude": {
@@ -1048,7 +1031,7 @@
         "total_barrels": 264077
       }
     ],
-    "avg_bbl_per_day": 1050835,
+    "avg_bbl_per_day": 1049402,
     "barrels_per_ton": 7.33,
     "cargo_load_factor": 0.95,
     "crude_categories": [
@@ -1076,43 +1059,43 @@
         "observed_days": 7,
         "start_day": "2026-12-12",
         "end_day": "2026-12-18",
-        "inbound_avg": 12.57,
+        "inbound_avg": 12.86,
         "outbound_avg": 15.14,
-        "total_crossings_avg": 27.71,
+        "total_crossings_avg": 28,
         "in_strait_avg": 39.29,
-        "inbound_total": 88,
+        "inbound_total": 90,
         "outbound_total": 106,
-        "total_crossings": 194
+        "total_crossings": 196
       },
       "14d": {
         "requested_days": 14,
         "observed_days": 14,
         "start_day": "2026-12-05",
         "end_day": "2026-12-18",
-        "inbound_avg": 14.64,
+        "inbound_avg": 14.79,
         "outbound_avg": 15,
-        "total_crossings_avg": 29.64,
+        "total_crossings_avg": 29.79,
         "in_strait_avg": 45.57,
-        "inbound_total": 205,
+        "inbound_total": 207,
         "outbound_total": 210,
-        "total_crossings": 415
+        "total_crossings": 417
       },
       "30d": {
         "requested_days": 30,
         "observed_days": 30,
         "start_day": "2026-11-19",
         "end_day": "2026-12-18",
-        "inbound_avg": 13.27,
-        "outbound_avg": 13.43,
-        "total_crossings_avg": 26.7,
-        "in_strait_avg": 39.63,
-        "inbound_total": 398,
-        "outbound_total": 403,
-        "total_crossings": 801
+        "inbound_avg": 13.33,
+        "outbound_avg": 13.33,
+        "total_crossings_avg": 26.67,
+        "in_strait_avg": 39.6,
+        "inbound_total": 400,
+        "outbound_total": 400,
+        "total_crossings": 800
       },
       "trend": {
-        "outbound_7d_vs_30d_pct": 12.73,
-        "total_crossings_7d_vs_30d_pct": 3.78
+        "outbound_7d_vs_30d_pct": 13.58,
+        "total_crossings_7d_vs_30d_pct": 4.99
       }
     },
     "oil_export_proxy": {
@@ -1137,36 +1120,39 @@
       "30d": {
         "requested_days": 30,
         "expected_complete_days": 30,
-        "observed_oil_days": 27,
-        "missing_day_count": 3,
+        "observed_oil_days": 26,
+        "missing_day_count": 4,
         "missing_days": [
+          "2026-11-19",
           "2026-11-23",
           "2026-11-30",
           "2026-12-05"
         ],
-        "completeness_pct": 90.0,
-        "observed_day_average_barrels": 1157814.3,
-        "observed_day_average_crude_barrels": 618440.56,
-        "observed_day_average_petrochem_barrels": 539373.74,
-        "observed_total_barrels": 31260986.0,
+        "completeness_pct": 86.67,
+        "observed_day_average_barrels": 1200692.04,
+        "observed_day_average_crude_barrels": 642226.73,
+        "observed_day_average_petrochem_barrels": 558465.31,
+        "observed_total_barrels": 31217993.0,
         "observed_crude_barrels": 16697895.0,
-        "observed_petrochem_barrels": 14563091.0,
+        "observed_petrochem_barrels": 14520098.0,
         "observed_crude_ships": 13,
-        "observed_petrochem_ships": 50,
+        "observed_petrochem_ships": 49,
         "missing_days_treated_as_zero": false,
         "physical_flow_measurement": false
       },
       "trend": {
-        "observed_day_average_7d_vs_30d_pct": 0.76
+        "observed_day_average_7d_vs_30d_pct": -2.84
       },
       "status": "PARTIAL_OBSERVATION",
       "warning": "AIS-derived tanker/DWT estimate. Missing days are not assumed to mean zero physical oil flow.",
       "physical_flow_measurement": false
     },
     "data_quality": {
-      "score": 100,
+      "score": 90,
       "status": "HIGH",
-      "issues": [],
+      "issues": [
+        "Oil-export proxy has missing days."
+      ],
       "interpretation": "Quality describes usability of the live AIS observation layer, not accuracy of physical oil throughput."
     },
     "model_role": {
