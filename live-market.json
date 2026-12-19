@@ -1,35 +1,35 @@
 {
   "meta": {
-    "updated": "2026-12-18 23:52 UTC",
+    "updated": "2026-12-19 04:59 UTC",
     "source_mode": "live",
-    "generated_at": "2026-12-18T23:52:48.294236Z",
+    "generated_at": "2026-12-19T04:59:04.472199Z",
     "update_interval_minutes": 30,
     "data_mode": "periodic_market_snapshot",
     "is_streaming": false,
-    "fallback_used": false
+    "fallback_used": true
   },
   "prices": {
-    "market_brent": 88.23,
+    "market_brent": 90.6,
     "market_wti": 81.05,
     "spot_brent": 83.33,
     "spot_wti": 77.73,
-    "live_brent": 88.23,
+    "live_brent": 90.6,
     "live_wti": 81.05,
-    "live_source": "yahoo_futures",
-    "market_source": "Yahoo Finance chart",
+    "live_source": "mixed_or_spot_fallback",
+    "market_source": "OilPriceAPI",
     "spot_source": "EIA via oil-data.json",
     "market_symbol_brent": "BZ=F",
     "market_symbol_wti": "CL=F",
-    "market_timestamp_brent": "2026-12-18T21:59:30Z",
-    "market_timestamp_wti": "2026-12-18T21:59:53Z",
-    "brent_fallback_used": false,
+    "market_timestamp_brent": "2026-12-18T21:55:00Z",
+    "market_timestamp_wti": "2026-12-18T21:55:00Z",
+    "brent_fallback_used": true,
     "wti_fallback_used": false,
     "currency": "USD",
     "unit": "USD/barrel"
   },
   "source_status": {
     "brent": {
-      "status": "market_futures",
+      "status": "independent_market_fallback",
       "error": null
     },
     "wti": {
@@ -38,24 +38,24 @@
     }
   },
   "risk": {
-    "global_trade_risk_index": 44.5,
-    "middle_east_conflict_impact": 58.5,
+    "global_trade_risk_index": 44.9,
+    "middle_east_conflict_impact": 59.7,
     "middle_east_conflict_label": "high",
     "daily_change": {
-      "global_trade_risk_index_change": 2.2,
-      "middle_east_conflict_impact_change": 4.8,
+      "global_trade_risk_index_change": 0.4,
+      "middle_east_conflict_impact_change": 1.2,
       "direction_global": "up",
       "direction_middle_east": "up"
     },
     "top_risks": [
       {
         "name": "Hormuzi-szoros",
-        "estimated_impact": 0.237,
+        "estimated_impact": 0.2372,
         "status": "severe"
       },
       {
         "name": "Bab el-Mandeb",
-        "estimated_impact": 0.0998,
+        "estimated_impact": 0.0999,
         "status": "medium"
       },
       {
@@ -65,48 +65,48 @@
       },
       {
         "name": "Szuezi térség",
-        "estimated_impact": 0.0765,
+        "estimated_impact": 0.0767,
         "status": "medium"
       },
       {
         "name": "Boszporusz",
-        "estimated_impact": 0.0141,
+        "estimated_impact": 0.0135,
         "status": "low"
       }
     ],
     "me_components": {
-      "structural_score": 68.9,
-      "osint_signal_score": 41.3,
-      "osint_raw_total_risk": 103.3,
+      "structural_score": 69.0,
+      "osint_signal_score": 44.2,
+      "osint_raw_total_risk": 110.4,
       "osint_risk_level": "LOW",
       "osint_confidence": "MEDIUM",
-      "osint_total_events": 87,
+      "osint_total_events": 97,
       "osint_top_locations": [
         {
           "name": "Israel",
-          "risk": 29.85
+          "risk": 33.85
         },
         {
           "name": "Iran",
-          "risk": 14.55
+          "risk": 15.15
         },
         {
           "name": "Gaza Strip",
-          "risk": 11.3
+          "risk": 12.15
         },
         {
-          "name": "Yemen",
-          "risk": 10.1
+          "name": "Iraq",
+          "risk": 9.4
         },
         {
           "name": "Middle East",
           "risk": 8.55
         }
       ],
-      "osint_updated": "2026-12-18 18:57 UTC",
+      "osint_updated": "2026-12-18 23:44 UTC",
       "osint_available": true,
       "osint_stale": false,
-      "osint_age_hours": 2.06,
+      "osint_age_hours": 0.5,
       "osint_used_in_blend": true,
       "conflict_signal_score": 9.6,
       "conflict_signal_raw_index": -0.48,
@@ -136,13 +136,13 @@
         "source_available": true,
         "source_stale": true,
         "source_updated": "2026-11-23T08:00:01Z",
-        "source_age_hours": 613.01,
+        "source_age_hours": 616.24,
         "source_event_count": 297,
         "used_in_model": false
       }
     },
     "risk_meta": {
-      "updated": "2026-12-18 21:00 UTC",
+      "updated": "2026-12-19 00:14 UTC",
       "method": "chokepoint structural impact model v8 + me osint signal v1 + conflict end matrix signal v2 + local security pressure v1",
       "uses_tanker_signal": true,
       "uses_me_security_signal": true,
