@@ -2,7 +2,7 @@
   "meta": {
     "collector": "Hormuz Flow Data Collector",
     "version": "1.4-calendar-freshness",
-    "generated_at": "2026-12-18T11:37:39.191374+00:00",
+    "generated_at": "2026-12-19T11:00:04.432914+00:00",
     "automatic": true,
     "repository": "energy-data",
     "mode": "AIS_FLOW_OBSERVATION"
@@ -48,12 +48,12 @@
     },
     "freshness": {
       "status": "RECENT",
-      "age_days": 5
+      "age_days": 6
     }
   },
   "freshness": {
     "status": "RECENT",
-    "age_days": 5
+    "age_days": 6
   },
   "data_quality": {
     "score": 85,
@@ -322,189 +322,192 @@
   },
   "current_calendar_windows": {
     "7d": {
-      "days": 2,
+      "days": 1,
       "n_total": {
-        "observations": 2,
-        "average": 1.5,
-        "median": 1.5,
+        "observations": 1,
+        "average": 1.0,
+        "median": 1.0,
         "min": 1.0,
-        "max": 2.0
-      },
-      "n_tanker": {
-        "observations": 2,
-        "average": 0.5,
-        "median": 0.5,
-        "min": 0.0,
         "max": 1.0
       },
+      "n_tanker": {
+        "observations": 1,
+        "average": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
       "n_cargo": {
-        "observations": 2,
+        "observations": 1,
         "average": 1.0,
         "median": 1.0,
         "min": 1.0,
         "max": 1.0
       },
       "capacity_total": {
-        "observations": 2,
-        "average": 99516.5,
-        "median": 99516.5,
+        "observations": 1,
+        "average": 76934.0,
+        "median": 76934.0,
         "min": 76934.0,
-        "max": 122099.0
+        "max": 76934.0
       },
       "capacity_tanker_valid_only": {
-        "observations": 2,
-        "average": 23342.0,
-        "median": 23342.0,
+        "observations": 1,
+        "average": 0.0,
+        "median": 0.0,
         "min": 0.0,
-        "max": 46684.0
+        "max": 0.0
       },
       "capacity_quality": {
-        "valid_days": 2,
+        "valid_days": 1,
         "invalid_days": 0,
         "valid_pct": 100.0
       },
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-18",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-19",
       "expected_days": 7,
-      "observed_days": 2,
-      "missing_days": 5,
+      "observed_days": 1,
+      "missing_days": 6,
       "missing_dates": [
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "coverage_pct": 28.57,
+      "coverage_pct": 14.29,
       "window_type": "CALENDAR_DAYS",
       "reference": "RUN_DATE"
     },
     "30d": {
-      "days": 25,
+      "days": 24,
       "n_total": {
-        "observations": 25,
-        "average": 2.76,
+        "observations": 24,
+        "average": 2.75,
         "median": 2.0,
         "min": 0.0,
         "max": 12.0
       },
       "n_tanker": {
-        "observations": 25,
-        "average": 0.8,
+        "observations": 24,
+        "average": 0.79,
         "median": 0.0,
         "min": 0.0,
         "max": 6.0
       },
       "n_cargo": {
-        "observations": 25,
+        "observations": 24,
         "average": 1.96,
         "median": 1.0,
         "min": 0.0,
         "max": 6.0
       },
       "capacity_total": {
-        "observations": 25,
-        "average": 61715.96,
-        "median": 40608.0,
+        "observations": 24,
+        "average": 60988.21,
+        "median": 39711.5,
         "min": 0.0,
         "max": 339030.0
       },
       "capacity_tanker_valid_only": {
-        "observations": 23,
-        "average": 21426.0,
+        "observations": 22,
+        "average": 22242.05,
         "median": 0.0,
         "min": 0.0,
         "max": 287176.0
       },
       "capacity_quality": {
-        "valid_days": 23,
+        "valid_days": 22,
         "invalid_days": 2,
-        "valid_pct": 92.0
+        "valid_pct": 91.67
       },
-      "start_date": "2026-11-19",
-      "end_date": "2026-12-18",
+      "start_date": "2026-11-20",
+      "end_date": "2026-12-19",
       "expected_days": 30,
-      "observed_days": 25,
-      "missing_days": 5,
+      "observed_days": 24,
+      "missing_days": 6,
       "missing_dates": [
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "coverage_pct": 83.33,
+      "coverage_pct": 80.0,
       "window_type": "CALENDAR_DAYS",
       "reference": "RUN_DATE"
     },
     "90d": {
-      "days": 85,
+      "days": 84,
       "n_total": {
-        "observations": 85,
-        "average": 3.19,
+        "observations": 84,
+        "average": 3.21,
         "median": 3.0,
         "min": 0.0,
         "max": 12.0
       },
       "n_tanker": {
-        "observations": 85,
-        "average": 0.81,
+        "observations": 84,
+        "average": 0.82,
         "median": 1.0,
         "min": 0.0,
         "max": 6.0
       },
       "n_cargo": {
-        "observations": 85,
-        "average": 2.38,
+        "observations": 84,
+        "average": 2.39,
         "median": 2.0,
         "min": 0.0,
         "max": 7.0
       },
       "capacity_total": {
-        "observations": 85,
-        "average": 67905.84,
-        "median": 50421.0,
+        "observations": 84,
+        "average": 68140.85,
+        "median": 52749.5,
         "min": 0.0,
         "max": 439887.0
       },
       "capacity_tanker_valid_only": {
-        "observations": 71,
-        "average": 17979.35,
+        "observations": 70,
+        "average": 18236.2,
         "median": 0.0,
         "min": 0.0,
         "max": 287176.0
       },
       "capacity_quality": {
-        "valid_days": 71,
+        "valid_days": 70,
         "invalid_days": 14,
-        "valid_pct": 83.53
+        "valid_pct": 83.33
       },
-      "start_date": "2026-09-20",
-      "end_date": "2026-12-18",
+      "start_date": "2026-09-21",
+      "end_date": "2026-12-19",
       "expected_days": 90,
-      "observed_days": 85,
-      "missing_days": 5,
+      "observed_days": 84,
+      "missing_days": 6,
       "missing_dates": [
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "coverage_pct": 94.44,
+      "coverage_pct": 93.33,
       "window_type": "CALENDAR_DAYS",
       "reference": "RUN_DATE"
     }
   },
   "source_diagnostics": {
     "request_succeeded": true,
-    "requested_at": "2026-12-18T11:37:39.191374+00:00",
+    "requested_at": "2026-12-19T11:00:04.432914+00:00",
     "latest_observation_date": "2026-12-13",
-    "observation_lag_calendar_days": 5,
+    "observation_lag_calendar_days": 6,
     "status": "SOURCE_DELAYED",
     "interpretation": "A successful API request does not imply recent source observations.",
     "latest_7d_coverage_pct": 100.0,
-    "current_7d_coverage_pct": 28.57
+    "current_7d_coverage_pct": 14.29
   },
   "ais_observed_disruption": {
     "indicator_name": "AIS_OBSERVED_DISRUPTION",
