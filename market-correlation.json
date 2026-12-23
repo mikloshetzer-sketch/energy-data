@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-23 02:34 UTC",
+    "updated": "2026-12-23 02:39 UTC",
     "source_file": "market-history.json",
     "method": "rolling pearson correlation + weighted lead-lag scan",
     "window_days": 7,
@@ -8,72 +8,72 @@
     "min_leader_correlation": 0.2
   },
   "latest": {
-    "leader": "hormuz_impact",
-    "leader_label": "Hormuz",
-    "leader_correlation": 0.273,
-    "leader_weighted_strength": 0.41,
+    "leader": "suez_impact",
+    "leader_label": "Suez",
+    "leader_correlation": 0.884,
+    "leader_weighted_strength": 0.972,
     "ranked": [
+      {
+        "key": "suez_impact",
+        "label": "Suez",
+        "correlation": 0.884,
+        "strategic_weight": 1.1,
+        "weighted_strength": 0.972
+      },
       {
         "key": "hormuz_impact",
         "label": "Hormuz",
-        "correlation": 0.273,
+        "correlation": -0.334,
         "strategic_weight": 1.5,
-        "weighted_strength": 0.41
-      },
-      {
-        "key": "bab_el_mandeb_impact",
-        "label": "Bab el-Mandeb",
-        "correlation": 0.301,
-        "strategic_weight": 1.3,
-        "weighted_strength": 0.391
+        "weighted_strength": 0.501
       },
       {
         "key": "bosporus_impact",
         "label": "Bosporus",
-        "correlation": 0.407,
+        "correlation": -0.169,
         "strategic_weight": 0.7,
-        "weighted_strength": 0.285
+        "weighted_strength": 0.118
       },
       {
-        "key": "suez_impact",
-        "label": "Suez",
-        "correlation": 0.136,
-        "strategic_weight": 1.1,
-        "weighted_strength": 0.15
+        "key": "bab_el_mandeb_impact",
+        "label": "Bab el-Mandeb",
+        "correlation": -0.035,
+        "strategic_weight": 1.3,
+        "weighted_strength": 0.046
       }
     ]
   },
   "leader_signal": {
     "hormuz_impact": {
       "label": "Hormuz",
-      "lag_days": -3,
-      "correlation": 0.353,
+      "lag_days": 0,
+      "correlation": 0.352,
       "strategic_weight": 1.5,
-      "weighted_strength": 0.53,
-      "signal": "leading"
+      "weighted_strength": 0.529,
+      "signal": "synchronous"
     },
     "suez_impact": {
       "label": "Suez",
       "lag_days": 3,
-      "correlation": 0.235,
+      "correlation": 0.234,
       "strategic_weight": 1.1,
-      "weighted_strength": 0.258,
+      "weighted_strength": 0.257,
       "signal": "lagging"
     },
     "bab_el_mandeb_impact": {
       "label": "Bab el-Mandeb",
       "lag_days": 0,
-      "correlation": 0.536,
+      "correlation": 0.535,
       "strategic_weight": 1.3,
-      "weighted_strength": 0.697,
+      "weighted_strength": 0.695,
       "signal": "synchronous"
     },
     "bosporus_impact": {
       "label": "Bosporus",
       "lag_days": -3,
-      "correlation": -0.162,
+      "correlation": -0.16,
       "strategic_weight": 0.7,
-      "weighted_strength": 0.113,
+      "weighted_strength": 0.112,
       "signal": "weak"
     }
   },
@@ -81,8 +81,8 @@
     "key": "bab_el_mandeb_impact",
     "label": "Bab el-Mandeb",
     "lag_days": 0,
-    "correlation": 0.536,
-    "weighted_strength": 0.697,
+    "correlation": 0.535,
+    "weighted_strength": 0.695,
     "signal": "synchronous",
     "text": "Bab el-Mandeb moves broadly in sync with Brent"
   },
@@ -2308,10 +2308,17 @@
     },
     {
       "date": "2026-12-22",
-      "brent_vs_hormuz_impact": 0.273,
-      "brent_vs_suez_impact": 0.136,
-      "brent_vs_bab_el_mandeb_impact": 0.301,
-      "brent_vs_bosporus_impact": 0.407
+      "brent_vs_hormuz_impact": 0.101,
+      "brent_vs_suez_impact": 0.749,
+      "brent_vs_bab_el_mandeb_impact": 0.253,
+      "brent_vs_bosporus_impact": 0.23
+    },
+    {
+      "date": "2026-12-23",
+      "brent_vs_hormuz_impact": -0.334,
+      "brent_vs_suez_impact": 0.884,
+      "brent_vs_bab_el_mandeb_impact": -0.035,
+      "brent_vs_bosporus_impact": -0.169
     }
   ]
 }
