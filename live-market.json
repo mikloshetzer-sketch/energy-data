@@ -1,27 +1,27 @@
 {
   "meta": {
-    "updated": "2026-12-23 07:48 UTC",
+    "updated": "2026-12-23 15:44 UTC",
     "source_mode": "live",
-    "generated_at": "2026-12-23T07:48:32.727109Z",
+    "generated_at": "2026-12-23T15:44:18.481005Z",
     "update_interval_minutes": 30,
     "data_mode": "periodic_market_snapshot",
     "is_streaming": false,
     "fallback_used": false
   },
   "prices": {
-    "market_brent": 89.81,
-    "market_wti": 83.11,
+    "market_brent": 88.05,
+    "market_wti": 81.03,
     "spot_brent": 83.33,
     "spot_wti": 77.73,
-    "live_brent": 89.81,
-    "live_wti": 83.11,
+    "live_brent": 88.05,
+    "live_wti": 81.03,
     "live_source": "yahoo_futures",
     "market_source": "Yahoo Finance chart",
     "spot_source": "EIA via oil-data.json",
     "market_symbol_brent": "BZ=F",
     "market_symbol_wti": "CL=F",
-    "market_timestamp_brent": "2026-12-23T07:38:26Z",
-    "market_timestamp_wti": "2026-12-23T07:38:31Z",
+    "market_timestamp_brent": "2026-12-23T15:34:08Z",
+    "market_timestamp_wti": "2026-12-23T15:34:17Z",
     "brent_fallback_used": false,
     "wti_fallback_used": false,
     "currency": "USD",
@@ -38,11 +38,11 @@
     }
   },
   "risk": {
-    "global_trade_risk_index": 46.0,
+    "global_trade_risk_index": 46.1,
     "middle_east_conflict_impact": 61.5,
     "middle_east_conflict_label": "high",
     "daily_change": {
-      "global_trade_risk_index_change": -1.5,
+      "global_trade_risk_index_change": -1.4,
       "middle_east_conflict_impact_change": -3.0,
       "direction_global": "down",
       "direction_middle_east": "down"
@@ -50,12 +50,12 @@
     "top_risks": [
       {
         "name": "Hormuzi-szoros",
-        "estimated_impact": 0.2374,
+        "estimated_impact": 0.2373,
         "status": "severe"
       },
       {
         "name": "Bab el-Mandeb",
-        "estimated_impact": 0.1001,
+        "estimated_impact": 0.1,
         "status": "medium"
       },
       {
@@ -65,26 +65,26 @@
       },
       {
         "name": "Szuezi térség",
-        "estimated_impact": 0.0833,
+        "estimated_impact": 0.0889,
         "status": "medium"
       },
       {
         "name": "Boszporusz",
-        "estimated_impact": 0.0135,
+        "estimated_impact": 0.0139,
         "status": "low"
       }
     ],
     "me_components": {
-      "structural_score": 70.1,
-      "osint_signal_score": 47.3,
-      "osint_raw_total_risk": 118.35,
+      "structural_score": 71.0,
+      "osint_signal_score": 45.7,
+      "osint_raw_total_risk": 114.35,
       "osint_risk_level": "LOW",
       "osint_confidence": "MEDIUM",
-      "osint_total_events": 101,
+      "osint_total_events": 102,
       "osint_top_locations": [
         {
           "name": "Iraq",
-          "risk": 18.95
+          "risk": 19.25
         },
         {
           "name": "Saudi Arabia",
@@ -92,21 +92,21 @@
         },
         {
           "name": "Iran",
-          "risk": 15.65
+          "risk": 11.9
         },
         {
-          "name": "Middle East",
-          "risk": 9.55
+          "name": "Israel",
+          "risk": 10.3
         },
         {
           "name": "Beirut",
-          "risk": 9.25
+          "risk": 9.7
         }
       ],
-      "osint_updated": "2026-12-23 02:24 UTC",
+      "osint_updated": "2026-12-23 11:31 UTC",
       "osint_available": true,
       "osint_stale": false,
-      "osint_age_hours": 3.27,
+      "osint_age_hours": 1.97,
       "osint_used_in_blend": true,
       "conflict_signal_score": 12.0,
       "conflict_signal_raw_index": -0.6,
@@ -136,13 +136,13 @@
         "source_available": true,
         "source_stale": true,
         "source_updated": "2026-12-19T12:02:04Z",
-        "source_age_hours": 89.64,
+        "source_age_hours": 97.46,
         "source_event_count": 371,
         "used_in_model": false
       }
     },
     "risk_meta": {
-      "updated": "2026-12-23 05:40 UTC",
+      "updated": "2026-12-23 13:29 UTC",
       "method": "chokepoint structural impact model v8 + me osint signal v1 + conflict end matrix signal v2 + local security pressure v1",
       "uses_tanker_signal": true,
       "uses_me_security_signal": true,
