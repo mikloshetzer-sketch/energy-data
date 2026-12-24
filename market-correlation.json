@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-24 18:56 UTC",
+    "updated": "2026-12-24 19:00 UTC",
     "source_file": "market-history.json",
     "method": "rolling pearson correlation + weighted lead-lag scan",
     "window_days": 7,
@@ -8,54 +8,54 @@
     "min_leader_correlation": 0.2
   },
   "latest": {
-    "leader": "suez_impact",
-    "leader_label": "Suez",
-    "leader_correlation": 0.378,
-    "leader_weighted_strength": 0.416,
+    "leader": "bab_el_mandeb_impact",
+    "leader_label": "Bab el-Mandeb",
+    "leader_correlation": -0.678,
+    "leader_weighted_strength": 0.881,
     "ranked": [
       {
-        "key": "suez_impact",
-        "label": "Suez",
-        "correlation": 0.378,
-        "strategic_weight": 1.1,
-        "weighted_strength": 0.416
+        "key": "bab_el_mandeb_impact",
+        "label": "Bab el-Mandeb",
+        "correlation": -0.678,
+        "strategic_weight": 1.3,
+        "weighted_strength": 0.881
       },
       {
         "key": "hormuz_impact",
         "label": "Hormuz",
-        "correlation": -0.209,
+        "correlation": -0.493,
         "strategic_weight": 1.5,
-        "weighted_strength": 0.314
+        "weighted_strength": 0.74
       },
       {
-        "key": "bab_el_mandeb_impact",
-        "label": "Bab el-Mandeb",
-        "correlation": -0.057,
-        "strategic_weight": 1.3,
-        "weighted_strength": 0.074
+        "key": "suez_impact",
+        "label": "Suez",
+        "correlation": 0.538,
+        "strategic_weight": 1.1,
+        "weighted_strength": 0.592
       },
       {
         "key": "bosporus_impact",
         "label": "Bosporus",
-        "correlation": -0.0,
+        "correlation": 0.482,
         "strategic_weight": 0.7,
-        "weighted_strength": 0.0
+        "weighted_strength": 0.337
       }
     ]
   },
   "leader_signal": {
     "hormuz_impact": {
       "label": "Hormuz",
-      "lag_days": -3,
-      "correlation": 0.35,
+      "lag_days": -2,
+      "correlation": 0.349,
       "strategic_weight": 1.5,
-      "weighted_strength": 0.525,
+      "weighted_strength": 0.524,
       "signal": "leading"
     },
     "suez_impact": {
       "label": "Suez",
       "lag_days": 3,
-      "correlation": 0.231,
+      "correlation": 0.232,
       "strategic_weight": 1.1,
       "weighted_strength": 0.255,
       "signal": "lagging"
@@ -2322,10 +2322,10 @@
     },
     {
       "date": "2026-12-24",
-      "brent_vs_hormuz_impact": -0.209,
-      "brent_vs_suez_impact": 0.378,
-      "brent_vs_bab_el_mandeb_impact": -0.057,
-      "brent_vs_bosporus_impact": -0.0
+      "brent_vs_hormuz_impact": -0.493,
+      "brent_vs_suez_impact": 0.538,
+      "brent_vs_bab_el_mandeb_impact": -0.678,
+      "brent_vs_bosporus_impact": 0.482
     }
   ]
 }
