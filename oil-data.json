@@ -1,18 +1,18 @@
 {
   "market": {
-    "brent": "89.03 USD/hordó",
-    "wti": "82.01 USD/hordó",
-    "inventory": "685.6 millió hordó",
+    "brent": "87.68 USD/hordó",
+    "wti": "80.49 USD/hordó",
+    "inventory": "682.8 millió hordó",
     "supply": "109.7 millió hordó/nap",
-    "brent_30d_trend": "-30.09%",
-    "brent_1d_change": "-1.13%",
-    "brent_7d_change": "-14.00%",
-    "wti_1d_change": "-1.84%",
-    "wti_7d_change": "-8.71%"
+    "brent_30d_trend": "+1.32%",
+    "brent_1d_change": "+1.13%",
+    "brent_7d_change": "+10.29%",
+    "wti_1d_change": "+2.57%",
+    "wti_7d_change": "+9.67%"
   },
   "spot": {
-    "brent": "83.33 USD/hordó",
-    "wti": "77.73 USD/hordó"
+    "brent": "93.05 USD/hordó",
+    "wti": "86.64 USD/hordó"
   },
   "production": {
     "current": "109.7 millió hordó/nap",
@@ -245,19 +245,19 @@
   },
   "regional_impact": {
     "europe": {
-      "level": "low",
-      "label": "Korlátozott hatás",
-      "score": 2.8,
+      "level": "moderate",
+      "label": "Mérsékelt hatás",
+      "score": 7.6,
       "factor": 1.0,
       "icon": "🇪🇺",
       "dependency_label": "Közepes kitettség",
       "dependency_note": "Európa importfüggő, ezért az ár- és ellátási sokkok gyorsan átgyűrűzhetnek az inflációba és az üzemanyagköltségekbe.",
-      "text": "Európában a hatás jelenleg inkább költségoldali figyelmeztetésként jelenik meg, nem szélsőséges sokkként."
+      "text": "Az európai piacok érzékelhetően reagálhatnak az olajár-emelkedésre, főként az importköltségek és az üzemanyagárak oldalán."
     },
     "america": {
       "level": "low",
       "label": "Korlátozott hatás",
-      "score": 1.7,
+      "score": 4.5,
       "factor": 0.6,
       "icon": "🇺🇸",
       "dependency_label": "Alacsonyabb közvetlen kitettség",
@@ -265,49 +265,52 @@
       "text": "Az amerikai piac termelői háttere miatt közvetlenül kevésbé sérülékeny, bár a globális ártrendek itt is megjelennek."
     },
     "asia": {
-      "level": "low",
-      "label": "Korlátozott hatás",
-      "score": 4.4,
+      "level": "high",
+      "label": "Magas hatás",
+      "score": 11.7,
       "factor": 1.55,
       "icon": "🌏",
       "dependency_label": "Nagyon magas kitettség",
       "dependency_note": "Ázsia erősen függ a közel-keleti importtól, ezért a Hormuzi-szoroshoz és a tankerforgalomhoz kapcsolódó zavarok itt csapódnak le legerősebben.",
-      "text": "Ázsiában is megjelenik a kockázat, de a jelenlegi indikátorok még nem utalnak szélsőséges piaci átgyűrűzésre."
+      "text": "Az ázsiai piacokon a közel-keleti kitettség miatt az ár- és ellátási sokk erősen érvényesülhet, különösen a finomított termékek és a tengeri szállítás terén."
     }
   },
   "meta": {
-    "updated": "2026-12-23 13:55 UTC",
+    "updated": "2026-12-24 13:58 UTC",
     "source": "EIA + Yahoo Finance + ME Security Monitor"
   },
   "risk": {
-    "score": 99.2,
-    "level": "low",
-    "label": "Alacsony",
+    "score": 114.3,
+    "level": "moderate",
+    "label": "Mérsékelt",
     "type": "geopolitical"
   },
   "energy_risk": {
-    "score": 35.3,
-    "level": "moderate",
-    "label": "Mérsékelt",
+    "score": 37.1,
+    "level": "high",
+    "label": "Magas",
     "components": {
-      "geopolitical": 11.3,
+      "geopolitical": 13.1,
       "price_level": 11.0,
       "price_momentum": 10.0,
       "market_stress": 3.0,
       "supply_pressure": 0.0
     },
-    "triggers": [],
+    "triggers": [
+      "85 USD feletti olajár geopolitikai feszültség mellett",
+      "legalább 10%-os heti Brent-emelkedés"
+    ],
     "method": "Összetett index: geopolitika 40%, árszint 20%, ármozgás 20%, piaci stressz 10%, készlet és kínálat 10%."
   },
   "market_stress": {
-    "score": 33.0,
+    "score": 35.0,
     "level": "watch",
     "label": "Mérsékelten feszült",
     "note": "A piac érzékenyebb a szokásosnál, de a mért adatok még nem mutatnak szélsőséges reakciót.",
     "components": {
-      "volatility": 13.0,
+      "volatility": 10.0,
       "price_level": 12.0,
-      "geopolitical": 0.0,
+      "geopolitical": 5.0,
       "supply_buffer": 0.0,
       "brent_wti_spread": 8.0
     },
@@ -330,16 +333,16 @@
       ]
     },
     "observed_values": {
-      "brent": 89.03,
-      "wti": 82.01,
-      "brent_1d_change": -1.127195064072144,
-      "brent_7d_change": -13.995252348023534,
-      "wti_1d_change": -1.8436671296880842,
-      "wti_7d_change": -8.71403405754551,
-      "brent_wti_spread": 7.02,
-      "inventory_million_barrels": 685.6,
+      "brent": 87.68,
+      "wti": 80.49,
+      "brent_1d_change": 1.1303119226170981,
+      "brent_7d_change": 10.288017067678075,
+      "wti_1d_change": 2.5689593938676474,
+      "wti_7d_change": 9.670886075949369,
+      "brent_wti_spread": 7.19,
+      "inventory_million_barrels": 682.8,
       "global_supply_mbd": 109.6963828,
-      "geopolitical_level": "low"
+      "geopolitical_level": "moderate"
     }
   },
   "forecast": {
@@ -349,12 +352,12 @@
     "note": "A rendszer jelenleg megfigyelt adatokat értékel, önálló árfolyam-előrejelzést nem készít."
   },
   "summary": {
-    "status": "Az olajpiac rövid távon enyhülő árnyomást mutat, ami kiegyensúlyozottabb piaci környezetre utalhat.",
+    "status": "A globális olajpiac jelenleg kiegyensúlyozottabb képet mutat, de a geopolitikai és kínálati tényezők továbbra is érdemben befolyásolják a kilátásokat.",
     "supply_note": "Az amerikai készletszint viszonylag magasabb, ami rövid távon részben tompíthatja az árakra nehezedő felfelé mutató nyomást.",
-    "risk_note": "A geopolitikai kockázatok jelenleg alacsonyabb szinten állnak, bár a stratégiai szűk keresztmetszetek továbbra is érzékeny pontok maradnak."
+    "risk_note": "A térségben mérsékelt, de figyelmet igénylő geopolitikai kockázatok maradtak fenn."
   },
   "drivers": {
-    "text": "A jelenlegi ármozgásokat elsősorban a keresleti és kínálati fundamentumok alakítják, miközben a Brent ár 30 napos csökkenése mérsékeltebb piaci hangulatra utal, miközben a magasabb amerikai készletszint részben csökkentheti a rövid távú árnyomást."
+    "text": "A jelenlegi ármozgásokat elsősorban a keresleti és kínálati fundamentumok alakítják, miközben a Brent ár 30 napos mozgása inkább mérsékelt irányt mutat, miközben a magasabb amerikai készletszint részben csökkentheti a rövid távú árnyomást."
   },
   "notes": {
     "price_basis": "A market blokk piaci (futures) árakat használ, a spot blokk EIA napi spot adatokat tartalmaz.",
