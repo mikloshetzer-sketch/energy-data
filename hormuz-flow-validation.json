@@ -2,7 +2,7 @@
   "meta": {
     "model": "Hormuz Flow Validation",
     "version": "1.0-observation-comparison",
-    "generated_at": "2026-12-24T14:53:18.532192+00:00",
+    "generated_at": "2026-12-25T14:49:42.179290+00:00",
     "mode": "DESCRIPTIVE_ONLY"
   },
   "inputs": {
@@ -10,45 +10,46 @@
       "file": "hormuz-flow.json",
       "available": true,
       "error": null,
-      "generated_at": "2026-12-24T12:47:48.992622+00:00"
+      "generated_at": "2026-12-25T12:37:45.985113+00:00"
     },
     "live_ais": {
       "file": "hormuz-live-ais.json",
       "available": true,
       "error": null,
-      "generated_at": "2026-12-24T08:25:32.914133+00:00"
+      "generated_at": "2026-12-25T08:41:34.151677+00:00"
     },
     "vessels": {
       "file": "hormuz-vessels.json",
       "available": true,
       "error": null,
-      "generated_at": "2026-12-24T14:29:39.577043+00:00"
+      "generated_at": "2026-12-25T14:22:55.908205+00:00"
     }
   },
   "latest_observations": {
     "portwatch": "2026-12-20",
-    "live_ais_crossings": "2026-12-23",
-    "live_ais_oil_proxy": "2026-12-23"
+    "live_ais_crossings": "2026-12-24",
+    "live_ais_oil_proxy": "2026-12-24"
   },
   "source_lags_calendar_days": {
-    "portwatch": 4,
+    "portwatch": 5,
     "live_ais_crossings": 1,
     "live_ais_oil_proxy": 1
   },
   "windows": {
     "7d": {
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-23",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-24",
       "expected_days": 7,
       "portwatch": {
-        "observed_days": 4,
-        "coverage_pct": 57.14,
+        "observed_days": 3,
+        "coverage_pct": 42.86,
         "missing_days": [
           "2026-12-21",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
-        "average_tankers_per_observed_day": 0.75
+        "average_tankers_per_observed_day": 0.67
       },
       "live_ais_crossings": {
         "observed_days": 7,
@@ -63,22 +64,12 @@
           "2026-12-21",
           "2026-12-22"
         ],
-        "average_barrels_per_observed_day": 1550619.8,
+        "average_barrels_per_observed_day": 1580372.0,
         "physical_flow_measurement": false
       },
-      "overlap_days": 4,
-      "overlap_coverage_pct": 57.14,
+      "overlap_days": 3,
+      "overlap_coverage_pct": 42.86,
       "daily_side_by_side": [
-        {
-          "day": "2026-12-17",
-          "portwatch_all_vessels": 7,
-          "portwatch_tankers": 1,
-          "live_ais_inbound": 18,
-          "live_ais_outbound": 13,
-          "live_ais_crossings_both_directions": 31,
-          "live_ais_oil_proxy_barrels": 808177,
-          "comparison_validated": false
-        },
         {
           "day": "2026-12-18",
           "portwatch_all_vessels": 2,
@@ -114,24 +105,25 @@
       "comparison_warning": "PortWatch vessel counts, Live AIS crossings and AIS-derived barrels use different populations/definitions. Side-by-side observations are not a validated numerical comparison."
     },
     "30d": {
-      "start_date": "2026-11-24",
-      "end_date": "2026-12-23",
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-24",
       "expected_days": 30,
       "portwatch": {
-        "observed_days": 27,
-        "coverage_pct": 90.0,
+        "observed_days": 26,
+        "coverage_pct": 86.67,
         "missing_days": [
           "2026-12-21",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
-        "average_tankers_per_observed_day": 0.78
+        "average_tankers_per_observed_day": 0.81
       },
       "live_ais_crossings": {
         "observed_days": 30,
         "coverage_pct": 100.0,
         "missing_days": [],
-        "average_both_directions_per_observed_day": 26.47
+        "average_both_directions_per_observed_day": 26.7
       },
       "live_ais_oil_proxy": {
         "observed_days": 27,
@@ -141,29 +133,19 @@
           "2026-12-21",
           "2026-12-22"
         ],
-        "average_barrels_per_observed_day": 1213295.11,
+        "average_barrels_per_observed_day": 1221502.48,
         "physical_flow_measurement": false
       },
-      "overlap_days": 27,
-      "overlap_coverage_pct": 90.0,
+      "overlap_days": 26,
+      "overlap_coverage_pct": 86.67,
       "daily_side_by_side": [
-        {
-          "day": "2026-11-24",
-          "portwatch_all_vessels": 0,
-          "portwatch_tankers": 0,
-          "live_ais_inbound": 6,
-          "live_ais_outbound": 11,
-          "live_ais_crossings_both_directions": 17,
-          "live_ais_oil_proxy_barrels": 735339,
-          "comparison_validated": false
-        },
         {
           "day": "2026-11-25",
           "portwatch_all_vessels": 1,
           "portwatch_tankers": 0,
-          "live_ais_inbound": 14,
-          "live_ais_outbound": 13,
-          "live_ais_crossings_both_directions": 27,
+          "live_ais_inbound": 7,
+          "live_ais_outbound": 12,
+          "live_ais_crossings_both_directions": 19,
           "live_ais_oil_proxy_barrels": 2074831,
           "comparison_validated": false
         },
@@ -181,9 +163,9 @@
           "day": "2026-11-27",
           "portwatch_all_vessels": 3,
           "portwatch_tankers": 0,
-          "live_ais_inbound": 11,
+          "live_ais_inbound": 12,
           "live_ais_outbound": 13,
-          "live_ais_crossings_both_directions": 24,
+          "live_ais_crossings_both_directions": 25,
           "live_ais_oil_proxy_barrels": 348962,
           "comparison_validated": false
         },
@@ -422,91 +404,24 @@
       "comparison_warning": "PortWatch vessel counts, Live AIS crossings and AIS-derived barrels use different populations/definitions. Side-by-side observations are not a validated numerical comparison."
     },
     "90d": {
-      "start_date": "2026-09-25",
-      "end_date": "2026-12-23",
+      "start_date": "2026-09-26",
+      "end_date": "2026-12-24",
       "expected_days": 90,
       "portwatch": {
-        "observed_days": 87,
-        "coverage_pct": 96.67,
+        "observed_days": 86,
+        "coverage_pct": 95.56,
         "missing_days": [
           "2026-12-21",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
-        "average_tankers_per_observed_day": 0.78
+        "average_tankers_per_observed_day": 0.77
       },
       "live_ais_crossings": {
         "observed_days": 30,
         "coverage_pct": 33.33,
         "missing_days": [
-          "2026-09-25",
-          "2026-09-26",
-          "2026-09-27",
-          "2026-09-28",
-          "2026-09-29",
-          "2026-09-30",
-          "2026-10-01",
-          "2026-10-02",
-          "2026-10-03",
-          "2026-10-04",
-          "2026-10-05",
-          "2026-10-06",
-          "2026-10-07",
-          "2026-10-08",
-          "2026-10-09",
-          "2026-10-10",
-          "2026-10-11",
-          "2026-10-12",
-          "2026-10-13",
-          "2026-10-14",
-          "2026-10-15",
-          "2026-10-16",
-          "2026-10-17",
-          "2026-10-18",
-          "2026-10-19",
-          "2026-10-20",
-          "2026-10-21",
-          "2026-10-22",
-          "2026-10-23",
-          "2026-10-24",
-          "2026-10-25",
-          "2026-10-26",
-          "2026-10-27",
-          "2026-10-28",
-          "2026-10-29",
-          "2026-10-30",
-          "2026-10-31",
-          "2026-11-01",
-          "2026-11-02",
-          "2026-11-03",
-          "2026-11-04",
-          "2026-11-05",
-          "2026-11-06",
-          "2026-11-07",
-          "2026-11-08",
-          "2026-11-09",
-          "2026-11-10",
-          "2026-11-11",
-          "2026-11-12",
-          "2026-11-13",
-          "2026-11-14",
-          "2026-11-15",
-          "2026-11-16",
-          "2026-11-17",
-          "2026-11-18",
-          "2026-11-19",
-          "2026-11-20",
-          "2026-11-21",
-          "2026-11-22",
-          "2026-11-23"
-        ],
-        "average_both_directions_per_observed_day": 26.47
-      },
-      "live_ais_oil_proxy": {
-        "observed_days": 27,
-        "coverage_pct": 30.0,
-        "missing_days": [
-          "2026-09-25",
           "2026-09-26",
           "2026-09-27",
           "2026-09-28",
@@ -566,33 +481,91 @@
           "2026-11-21",
           "2026-11-22",
           "2026-11-23",
+          "2026-11-24"
+        ],
+        "average_both_directions_per_observed_day": 26.7
+      },
+      "live_ais_oil_proxy": {
+        "observed_days": 27,
+        "coverage_pct": 30.0,
+        "missing_days": [
+          "2026-09-26",
+          "2026-09-27",
+          "2026-09-28",
+          "2026-09-29",
+          "2026-09-30",
+          "2026-10-01",
+          "2026-10-02",
+          "2026-10-03",
+          "2026-10-04",
+          "2026-10-05",
+          "2026-10-06",
+          "2026-10-07",
+          "2026-10-08",
+          "2026-10-09",
+          "2026-10-10",
+          "2026-10-11",
+          "2026-10-12",
+          "2026-10-13",
+          "2026-10-14",
+          "2026-10-15",
+          "2026-10-16",
+          "2026-10-17",
+          "2026-10-18",
+          "2026-10-19",
+          "2026-10-20",
+          "2026-10-21",
+          "2026-10-22",
+          "2026-10-23",
+          "2026-10-24",
+          "2026-10-25",
+          "2026-10-26",
+          "2026-10-27",
+          "2026-10-28",
+          "2026-10-29",
+          "2026-10-30",
+          "2026-10-31",
+          "2026-11-01",
+          "2026-11-02",
+          "2026-11-03",
+          "2026-11-04",
+          "2026-11-05",
+          "2026-11-06",
+          "2026-11-07",
+          "2026-11-08",
+          "2026-11-09",
+          "2026-11-10",
+          "2026-11-11",
+          "2026-11-12",
+          "2026-11-13",
+          "2026-11-14",
+          "2026-11-15",
+          "2026-11-16",
+          "2026-11-17",
+          "2026-11-18",
+          "2026-11-19",
+          "2026-11-20",
+          "2026-11-21",
+          "2026-11-22",
+          "2026-11-23",
+          "2026-11-24",
           "2026-12-05",
           "2026-12-21",
           "2026-12-22"
         ],
-        "average_barrels_per_observed_day": 1213295.11,
+        "average_barrels_per_observed_day": 1221502.48,
         "physical_flow_measurement": false
       },
-      "overlap_days": 27,
-      "overlap_coverage_pct": 30.0,
+      "overlap_days": 26,
+      "overlap_coverage_pct": 28.89,
       "daily_side_by_side": [
-        {
-          "day": "2026-11-24",
-          "portwatch_all_vessels": 0,
-          "portwatch_tankers": 0,
-          "live_ais_inbound": 6,
-          "live_ais_outbound": 11,
-          "live_ais_crossings_both_directions": 17,
-          "live_ais_oil_proxy_barrels": 735339,
-          "comparison_validated": false
-        },
         {
           "day": "2026-11-25",
           "portwatch_all_vessels": 1,
           "portwatch_tankers": 0,
-          "live_ais_inbound": 14,
-          "live_ais_outbound": 13,
-          "live_ais_crossings_both_directions": 27,
+          "live_ais_inbound": 7,
+          "live_ais_outbound": 12,
+          "live_ais_crossings_both_directions": 19,
           "live_ais_oil_proxy_barrels": 2074831,
           "comparison_validated": false
         },
@@ -610,9 +583,9 @@
           "day": "2026-11-27",
           "portwatch_all_vessels": 3,
           "portwatch_tankers": 0,
-          "live_ais_inbound": 11,
+          "live_ais_inbound": 12,
           "live_ais_outbound": 13,
-          "live_ais_crossings_both_directions": 24,
+          "live_ais_crossings_both_directions": 25,
           "live_ais_oil_proxy_barrels": 348962,
           "comparison_validated": false
         },
