@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-30 01:58 UTC",
+    "updated": "2026-12-30 08:04 UTC",
     "source_file": "market-history.json",
     "method": "rolling pearson correlation + weighted lead-lag scan",
     "window_days": 7,
@@ -16,30 +16,30 @@
       {
         "key": "hormuz_impact",
         "label": "Hormuz",
-        "correlation": 0.096,
+        "correlation": 0.076,
         "strategic_weight": 1.5,
-        "weighted_strength": 0.144
+        "weighted_strength": 0.114
       },
       {
         "key": "bab_el_mandeb_impact",
         "label": "Bab el-Mandeb",
-        "correlation": 0.068,
+        "correlation": 0.076,
         "strategic_weight": 1.3,
-        "weighted_strength": 0.088
-      },
-      {
-        "key": "suez_impact",
-        "label": "Suez",
-        "correlation": 0.065,
-        "strategic_weight": 1.1,
-        "weighted_strength": 0.072
+        "weighted_strength": 0.099
       },
       {
         "key": "bosporus_impact",
         "label": "Bosporus",
-        "correlation": -0.05,
+        "correlation": -0.098,
         "strategic_weight": 0.7,
-        "weighted_strength": 0.035
+        "weighted_strength": 0.069
+      },
+      {
+        "key": "suez_impact",
+        "label": "Suez",
+        "correlation": 0.04,
+        "strategic_weight": 1.1,
+        "weighted_strength": 0.044
       }
     ]
   },
@@ -55,7 +55,7 @@
     "suez_impact": {
       "label": "Suez",
       "lag_days": 3,
-      "correlation": 0.234,
+      "correlation": 0.235,
       "strategic_weight": 1.1,
       "weighted_strength": 0.258,
       "signal": "lagging"
@@ -2357,17 +2357,17 @@
     },
     {
       "date": "2026-12-29",
-      "brent_vs_hormuz_impact": 0.044,
-      "brent_vs_suez_impact": 0.19,
-      "brent_vs_bab_el_mandeb_impact": 0.133,
-      "brent_vs_bosporus_impact": 0.181
+      "brent_vs_hormuz_impact": -0.07,
+      "brent_vs_suez_impact": 0.181,
+      "brent_vs_bab_el_mandeb_impact": -0.022,
+      "brent_vs_bosporus_impact": 0.152
     },
     {
       "date": "2026-12-30",
-      "brent_vs_hormuz_impact": 0.096,
-      "brent_vs_suez_impact": 0.065,
-      "brent_vs_bab_el_mandeb_impact": 0.068,
-      "brent_vs_bosporus_impact": -0.05
+      "brent_vs_hormuz_impact": 0.076,
+      "brent_vs_suez_impact": 0.04,
+      "brent_vs_bab_el_mandeb_impact": 0.076,
+      "brent_vs_bosporus_impact": -0.098
     }
   ]
 }
