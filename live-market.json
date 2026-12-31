@@ -1,27 +1,27 @@
 {
   "meta": {
-    "updated": "2026-12-30 22:27 UTC",
+    "updated": "2026-12-31 03:01 UTC",
     "source_mode": "live",
-    "generated_at": "2026-12-30T22:27:10.311719Z",
+    "generated_at": "2026-12-31T03:01:30.343308Z",
     "update_interval_minutes": 30,
     "data_mode": "periodic_market_snapshot",
     "is_streaming": false,
     "fallback_used": false
   },
   "prices": {
-    "market_brent": 85.44,
-    "market_wti": 77.43,
+    "market_brent": 86.5,
+    "market_wti": 78.49,
     "spot_brent": 93.05,
     "spot_wti": 86.64,
-    "live_brent": 85.44,
-    "live_wti": 77.43,
+    "live_brent": 86.5,
+    "live_wti": 78.49,
     "live_source": "yahoo_futures",
     "market_source": "Yahoo Finance chart",
     "spot_source": "EIA via oil-data.json",
     "market_symbol_brent": "BZ=F",
     "market_symbol_wti": "CL=F",
-    "market_timestamp_brent": "2026-12-30T21:59:58Z",
-    "market_timestamp_wti": "2026-12-30T21:59:58Z",
+    "market_timestamp_brent": "2026-12-31T02:04:30Z",
+    "market_timestamp_wti": "2026-12-31T02:04:56Z",
     "brent_fallback_used": false,
     "wti_fallback_used": false,
     "currency": "USD",
@@ -38,14 +38,14 @@
     }
   },
   "risk": {
-    "global_trade_risk_index": 44.3,
-    "middle_east_conflict_impact": 57.3,
+    "global_trade_risk_index": 44.2,
+    "middle_east_conflict_impact": 57.1,
     "middle_east_conflict_label": "high",
     "daily_change": {
-      "global_trade_risk_index_change": 0.2,
-      "middle_east_conflict_impact_change": 0.5,
-      "direction_global": "up",
-      "direction_middle_east": "up"
+      "global_trade_risk_index_change": -0.1,
+      "middle_east_conflict_impact_change": -0.2,
+      "direction_global": "down",
+      "direction_middle_east": "down"
     },
     "top_risks": [
       {
@@ -76,37 +76,37 @@
     ],
     "me_components": {
       "structural_score": 72.2,
-      "osint_signal_score": 32.5,
-      "osint_raw_total_risk": 81.15,
+      "osint_signal_score": 31.9,
+      "osint_raw_total_risk": 79.8,
       "osint_risk_level": "LOW",
       "osint_confidence": "MEDIUM",
-      "osint_total_events": 73,
+      "osint_total_events": 75,
       "osint_top_locations": [
         {
           "name": "Israel",
-          "risk": 26.8
+          "risk": 27.85
         },
         {
           "name": "Yemen",
-          "risk": 20.3
+          "risk": 18.45
         },
         {
           "name": "Iran",
-          "risk": 11.5
+          "risk": 11.75
         },
         {
           "name": "Iraq",
-          "risk": 6.7
+          "risk": 7.7
         },
         {
           "name": "Gaza Strip",
           "risk": 4.05
         }
       ],
-      "osint_updated": "2026-12-30 11:55 UTC",
+      "osint_updated": "2026-12-30 19:35 UTC",
       "osint_available": true,
       "osint_stale": false,
-      "osint_age_hours": 7.39,
+      "osint_age_hours": 5.38,
       "osint_used_in_blend": true,
       "conflict_signal_score": 20.4,
       "conflict_signal_raw_index": -1.02,
@@ -136,13 +136,13 @@
         "source_available": true,
         "source_stale": true,
         "source_updated": "2026-12-19T12:02:04Z",
-        "source_age_hours": 271.27,
+        "source_age_hours": 276.93,
         "source_event_count": 371,
         "used_in_model": false
       }
     },
     "risk_meta": {
-      "updated": "2026-12-30 19:18 UTC",
+      "updated": "2026-12-31 00:57 UTC",
       "method": "chokepoint structural impact model v8 + me osint signal v1 + conflict end matrix signal v2 + local security pressure v1",
       "uses_tanker_signal": true,
       "uses_me_security_signal": true,
