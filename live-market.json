@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2027-01-01 07:35 UTC",
+    "updated": "2027-01-01 16:03 UTC",
     "source_mode": "live",
-    "generated_at": "2027-01-01T07:35:44.310154Z",
+    "generated_at": "2027-01-01T16:03:02.528745Z",
     "update_interval_minutes": 30,
     "data_mode": "periodic_market_snapshot",
     "is_streaming": false,
@@ -38,34 +38,34 @@
     }
   },
   "risk": {
-    "global_trade_risk_index": 39.5,
-    "middle_east_conflict_impact": 46.9,
+    "global_trade_risk_index": 41.1,
+    "middle_east_conflict_impact": 50.3,
     "middle_east_conflict_label": "medium",
     "daily_change": {
-      "global_trade_risk_index_change": -4.7,
-      "middle_east_conflict_impact_change": -10.0,
+      "global_trade_risk_index_change": -3.1,
+      "middle_east_conflict_impact_change": -6.6,
       "direction_global": "down",
       "direction_middle_east": "down"
     },
     "top_risks": [
       {
         "name": "Hormuzi-szoros",
-        "estimated_impact": 0.2471,
+        "estimated_impact": 0.2477,
         "status": "severe"
       },
       {
         "name": "Bab el-Mandeb",
-        "estimated_impact": 0.1032,
+        "estimated_impact": 0.1036,
         "status": "medium"
       },
       {
         "name": "Malaka-szoros",
-        "estimated_impact": 0.0988,
+        "estimated_impact": 0.0991,
         "status": "medium"
       },
       {
         "name": "Szuezi térség",
-        "estimated_impact": 0.0784,
+        "estimated_impact": 0.0789,
         "status": "medium"
       },
       {
@@ -75,30 +75,38 @@
       }
     ],
     "me_components": {
-      "structural_score": 71.5,
-      "osint_signal_score": 5.8,
-      "osint_raw_total_risk": 14.4,
+      "structural_score": 71.7,
+      "osint_signal_score": 14.7,
+      "osint_raw_total_risk": 36.7,
       "osint_risk_level": "LOW",
       "osint_confidence": "LOW",
-      "osint_total_events": 10,
+      "osint_total_events": 34,
       "osint_top_locations": [
         {
           "name": "Israel",
-          "risk": 8.65
+          "risk": 11.1
+        },
+        {
+          "name": "Yemen",
+          "risk": 8.25
         },
         {
           "name": "Iran",
-          "risk": 5.15
+          "risk": 5.25
         },
         {
-          "name": "Beirut",
-          "risk": 0.6
+          "name": "Iraq",
+          "risk": 3.5
+        },
+        {
+          "name": "Gaza Strip",
+          "risk": 3.15
         }
       ],
-      "osint_updated": "2026-12-31 23:38 UTC",
+      "osint_updated": "2027-01-01 06:58 UTC",
       "osint_available": true,
       "osint_stale": false,
-      "osint_age_hours": 4.05,
+      "osint_age_hours": 5.5,
       "osint_used_in_blend": true,
       "conflict_signal_score": 25.2,
       "conflict_signal_raw_index": -1.26,
@@ -128,13 +136,13 @@
         "source_available": true,
         "source_stale": true,
         "source_updated": "2026-12-19T12:02:04Z",
-        "source_age_hours": 303.65,
+        "source_age_hours": 312.43,
         "source_event_count": 371,
         "used_in_model": false
       }
     },
     "risk_meta": {
-      "updated": "2027-01-01 03:40 UTC",
+      "updated": "2027-01-01 12:27 UTC",
       "method": "chokepoint structural impact model v8 + me osint signal v1 + conflict end matrix signal v2 + local security pressure v1",
       "uses_tanker_signal": true,
       "uses_me_security_signal": true,
