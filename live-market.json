@@ -1,22 +1,22 @@
 {
   "meta": {
-    "updated": "2027-01-01 00:21 UTC",
+    "updated": "2027-01-01 07:35 UTC",
     "source_mode": "live",
-    "generated_at": "2027-01-01T00:21:12.540105Z",
+    "generated_at": "2027-01-01T07:35:44.310154Z",
     "update_interval_minutes": 30,
     "data_mode": "periodic_market_snapshot",
     "is_streaming": false,
     "fallback_used": true
   },
   "prices": {
-    "market_brent": 89.37,
+    "market_brent": 90.26,
     "market_wti": 80.64,
     "spot_brent": 88.09,
     "spot_wti": 80.9,
-    "live_brent": 89.37,
+    "live_brent": 90.26,
     "live_wti": 80.64,
     "live_source": "mixed_or_spot_fallback",
-    "market_source": "UKOilWatch / Stooq",
+    "market_source": "OilPriceAPI",
     "spot_source": "EIA via oil-data.json",
     "market_symbol_brent": "BZ=F",
     "market_symbol_wti": "CL=F",
@@ -29,7 +29,7 @@
   },
   "source_status": {
     "brent": {
-      "status": "secondary_market_control",
+      "status": "independent_market_fallback",
       "error": null
     },
     "wti": {
@@ -38,75 +38,67 @@
     }
   },
   "risk": {
-    "global_trade_risk_index": 44.2,
-    "middle_east_conflict_impact": 56.9,
-    "middle_east_conflict_label": "high",
+    "global_trade_risk_index": 39.5,
+    "middle_east_conflict_impact": 46.9,
+    "middle_east_conflict_label": "medium",
     "daily_change": {
-      "global_trade_risk_index_change": -0.1,
-      "middle_east_conflict_impact_change": -0.4,
+      "global_trade_risk_index_change": -4.7,
+      "middle_east_conflict_impact_change": -10.0,
       "direction_global": "down",
       "direction_middle_east": "down"
     },
     "top_risks": [
       {
         "name": "Hormuzi-szoros",
-        "estimated_impact": 0.2488,
+        "estimated_impact": 0.2471,
         "status": "severe"
       },
       {
         "name": "Bab el-Mandeb",
-        "estimated_impact": 0.1045,
+        "estimated_impact": 0.1032,
         "status": "medium"
       },
       {
         "name": "Malaka-szoros",
-        "estimated_impact": 0.0993,
+        "estimated_impact": 0.0988,
         "status": "medium"
       },
       {
         "name": "Szuezi térség",
-        "estimated_impact": 0.0799,
+        "estimated_impact": 0.0784,
         "status": "medium"
       },
       {
         "name": "Boszporusz",
-        "estimated_impact": 0.0131,
+        "estimated_impact": 0.0129,
         "status": "low"
       }
     ],
     "me_components": {
-      "structural_score": 72.2,
-      "osint_signal_score": 31.5,
-      "osint_raw_total_risk": 78.65,
+      "structural_score": 71.5,
+      "osint_signal_score": 5.8,
+      "osint_raw_total_risk": 14.4,
       "osint_risk_level": "LOW",
-      "osint_confidence": "MEDIUM",
-      "osint_total_events": 74,
+      "osint_confidence": "LOW",
+      "osint_total_events": 10,
       "osint_top_locations": [
         {
-          "name": "Yemen",
-          "risk": 22.3
+          "name": "Israel",
+          "risk": 8.65
         },
         {
           "name": "Iran",
-          "risk": 20.85
+          "risk": 5.15
         },
         {
-          "name": "Israel",
-          "risk": 16.75
-        },
-        {
-          "name": "Iraq",
-          "risk": 5.35
-        },
-        {
-          "name": "Gaza Strip",
-          "risk": 3.6
+          "name": "Beirut",
+          "risk": 0.6
         }
       ],
-      "osint_updated": "2026-12-31 17:56 UTC",
+      "osint_updated": "2026-12-31 23:38 UTC",
       "osint_available": true,
       "osint_stale": false,
-      "osint_age_hours": 4.63,
+      "osint_age_hours": 4.05,
       "osint_used_in_blend": true,
       "conflict_signal_score": 25.2,
       "conflict_signal_raw_index": -1.26,
@@ -136,13 +128,13 @@
         "source_available": true,
         "source_stale": true,
         "source_updated": "2026-12-19T12:02:04Z",
-        "source_age_hours": 298.53,
+        "source_age_hours": 303.65,
         "source_event_count": 371,
         "used_in_model": false
       }
     },
     "risk_meta": {
-      "updated": "2026-12-31 22:33 UTC",
+      "updated": "2027-01-01 03:40 UTC",
       "method": "chokepoint structural impact model v8 + me osint signal v1 + conflict end matrix signal v2 + local security pressure v1",
       "uses_tanker_signal": true,
       "uses_me_security_signal": true,
