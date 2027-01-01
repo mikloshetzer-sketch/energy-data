@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T14:53:43Z",
+    "generated_at": "2027-01-01T15:23:01Z",
     "generator": "scripts/update_global_oil_balance.py",
     "generator_version": "1.1.0",
     "source": "U.S. Energy Information Administration (EIA), STEO",
@@ -9,7 +9,7 @@
     "unit": "million barrels per day",
     "is_forecast_series": true,
     "method_version": "physical_balance_v2_current_period",
-    "requested_current_period": "2026-12",
+    "requested_current_period": "2027-01",
     "current_selection_method": "exact_current_month"
   },
   "series_definition": {
@@ -28,26 +28,26 @@
     }
   },
   "current": {
-    "period": "2026-12",
-    "period_type": "current_month_estimate",
-    "global_supply_mbd": 104.853,
-    "global_demand_mbd": 104.755,
-    "balance_mbd": 0.098,
-    "balance_state": "balanced",
-    "balance_state_hu": "Közel egyensúly",
-    "balance_state_en": "Near balance"
-  },
-  "current_period": "2026-12",
-  "current_global_supply_mbd": 104.853,
-  "current_global_demand_mbd": 104.755,
-  "current_balance_mbd": 0.098,
-  "current_balance_state": "balanced",
-  "next_month_forecast": {
     "period": "2027-01",
-    "period_type": "forecast",
+    "period_type": "current_month_estimate",
     "global_supply_mbd": 105.044,
     "global_demand_mbd": 101.857,
     "balance_mbd": 3.187,
+    "balance_state": "surplus_high",
+    "balance_state_hu": "Jelentős többlet",
+    "balance_state_en": "Material surplus"
+  },
+  "current_period": "2027-01",
+  "current_global_supply_mbd": 105.044,
+  "current_global_demand_mbd": 101.857,
+  "current_balance_mbd": 3.187,
+  "current_balance_state": "surplus_high",
+  "next_month_forecast": {
+    "period": "2027-02",
+    "period_type": "forecast",
+    "global_supply_mbd": 105.895,
+    "global_demand_mbd": 104.244,
+    "balance_mbd": 1.651,
     "balance_state": "surplus_high",
     "balance_state_hu": "Jelentős többlet",
     "balance_state_en": "Material surplus"
@@ -64,24 +64,24 @@
   },
   "forecast_until": "2027-12",
   "latest": {
-    "period": "2026-12",
+    "period": "2027-01",
     "period_type": "current_month_estimate",
-    "global_supply_mbd": 104.853,
-    "global_demand_mbd": 104.755,
-    "balance_mbd": 0.098,
-    "balance_state": "balanced",
-    "balance_state_hu": "Közel egyensúly",
-    "balance_state_en": "Near balance"
+    "global_supply_mbd": 105.044,
+    "global_demand_mbd": 101.857,
+    "balance_mbd": 3.187,
+    "balance_state": "surplus_high",
+    "balance_state_hu": "Jelentős többlet",
+    "balance_state_en": "Material surplus"
   },
-  "period": "2026-12",
-  "global_supply_mbd": 104.853,
-  "global_demand_mbd": 104.755,
-  "balance_mbd": 0.098,
-  "balance_state": "balanced",
-  "balance_state_hu": "Közel egyensúly",
-  "balance_state_en": "Near balance",
-  "summary_hu": "Az EIA STEO 2026-12 időszakra 104.85 millió hordó/nap globális folyékonyüzemanyag-kínálatot és 104.75 millió hordó/nap fogyasztást jelez. A jelenlegi havi fizikai mérleg +0.10 millió hordó/nap, ami kínálati többletet és készletépítési lehetőséget jelezhet.",
-  "summary_en": "For 2026-12, the EIA STEO indicates global liquid-fuels supply of 104.85 million barrels per day and consumption of 104.75 million barrels per day. The current-month physical balance is +0.10 mb/d, indicating a surplus and potential inventory build.",
+  "period": "2027-01",
+  "global_supply_mbd": 105.044,
+  "global_demand_mbd": 101.857,
+  "balance_mbd": 3.187,
+  "balance_state": "surplus_high",
+  "balance_state_hu": "Jelentős többlet",
+  "balance_state_en": "Material surplus",
+  "summary_hu": "Az EIA STEO 2027-01 időszakra 105.04 millió hordó/nap globális folyékonyüzemanyag-kínálatot és 101.86 millió hordó/nap fogyasztást jelez. A jelenlegi havi fizikai mérleg +3.19 millió hordó/nap, ami kínálati többletet és készletépítési lehetőséget jelezhet.",
+  "summary_en": "For 2027-01, the EIA STEO indicates global liquid-fuels supply of 105.04 million barrels per day and consumption of 101.86 million barrels per day. The current-month physical balance is +3.19 mb/d, indicating a surplus and potential inventory build.",
   "forecast_summary_hu": "Az EIA STEO 2027-12 időszakra 109.70 millió hordó/nap globális folyékonyüzemanyag-kínálatot és 106.07 millió hordó/nap fogyasztást jelez. A előrejelzési fizikai mérleg +3.63 millió hordó/nap, ami kínálati többletet és készletépítési lehetőséget jelezhet.",
   "forecast_summary_en": "For 2027-12, the EIA STEO indicates global liquid-fuels supply of 109.70 million barrels per day and consumption of 106.07 million barrels per day. The forecast physical balance is +3.63 mb/d, indicating a surplus and potential inventory build.",
   "series": [
@@ -557,7 +557,7 @@
     },
     {
       "period": "2026-12",
-      "period_type": "current_month_estimate",
+      "period_type": "historical_or_estimate",
       "global_supply_mbd": 104.853,
       "global_demand_mbd": 104.755,
       "balance_mbd": 0.098,
@@ -567,7 +567,7 @@
     },
     {
       "period": "2027-01",
-      "period_type": "forecast",
+      "period_type": "current_month_estimate",
       "global_supply_mbd": 105.044,
       "global_demand_mbd": 101.857,
       "balance_mbd": 3.187,
